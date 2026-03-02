@@ -2,7 +2,7 @@
 
 export default function WhatsAppFloat() {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/255710885320", "_blank")
+    window.open("https://wa.me/255682025257", "_blank")
   }
 
   return (

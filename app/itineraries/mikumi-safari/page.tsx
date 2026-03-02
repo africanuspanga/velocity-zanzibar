@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Mikumi Day Trip Safari - $430 Per Person | ZANZIONE TOURS",
+  title: "Mikumi Day Trip Safari - $430 Per Person | Velocity Zanzibar Tours & Safaris",
   description:
     "Full-day flying safari to Mikumi National Park from Zanzibar. See elephants, giraffes, lions, and zebras. Includes round-trip flights, game drive, and bush lunch. Perfect day safari experience.",
   alternates: {
@@ -29,7 +29,7 @@ export default function MikumiSafariPage() {
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="flex text-golden">
+            <div className="flex text-velocity-orange">
               {[...Array(4)].map((_, i) => (
                 <Star key={i} className="w-6 h-6 fill-current" />
               ))}
@@ -58,7 +58,7 @@ export default function MikumiSafariPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
-              <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">Package Overview</h2>
+              <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">Package Overview</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 Experience the thrill of an African safari in just one day! Our Mikumi Day Trip Safari offers a perfect
                 opportunity for those with limited time to witness Tanzania's incredible wildlife. Fly from Zanzibar to
@@ -70,31 +70,31 @@ export default function MikumiSafariPage() {
                 habitat. This package includes round-trip flights, full-day guided game drive, and a bush lunch.
               </p>
 
-              <div className="bg-golden/10 border-l-4 border-golden p-6 mb-8">
-                <h3 className="text-xl font-semibold text-blue-season mb-3">Package Highlights</h3>
+              <div className="bg-velocity-orange/10 border-l-4 border-velocity-orange p-6 mb-8">
+                <h3 className="text-xl font-semibold text-velocity-navy mb-3">Package Highlights</h3>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Round-trip flights from Zanzibar to Mikumi</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Full-day guided game drive in 4x4 safari vehicle</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Bush lunch at scenic picnic site in the park</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Expert safari guide with wildlife knowledge</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Park entrance fees included</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Perfect for families and day trippers</span>
                   </li>
                 </ul>
@@ -105,29 +105,29 @@ export default function MikumiSafariPage() {
               <Card className="sticky top-24">
                 <CardContent className="p-6">
                   <div className="text-center mb-6">
-                    <p className="text-3xl font-bold text-golden mb-2">$430</p>
+                    <p className="text-3xl font-bold text-velocity-orange mb-2">$430</p>
                     <p className="text-gray-600">Per Person</p>
                   </div>
 
                   <div className="space-y-4 mb-6">
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Clock className="w-5 h-5 text-blue-season" />
+                      <Clock className="w-5 h-5 text-velocity-navy" />
                       <span>1 Full Day</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Plane className="w-5 h-5 text-blue-season" />
+                      <Plane className="w-5 h-5 text-velocity-navy" />
                       <span>Flights Included</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Utensils className="w-5 h-5 text-blue-season" />
+                      <Utensils className="w-5 h-5 text-velocity-navy" />
                       <span>Bush Lunch Included</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Camera className="w-5 h-5 text-blue-season" />
+                      <Camera className="w-5 h-5 text-velocity-navy" />
                       <span>Full-Day Game Drive</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Binoculars className="w-5 h-5 text-blue-season" />
+                      <Binoculars className="w-5 h-5 text-velocity-navy" />
                       <span>Expert Guide</span>
                     </div>
                   </div>
@@ -135,7 +135,7 @@ export default function MikumiSafariPage() {
                   <BookingModal 
                     tourName="Mikumi Day Trip Safari" 
                     trigger={
-                      <Button className="w-full bg-golden hover:bg-golden/90 text-white font-semibold py-6 text-lg">
+                      <Button className="w-full bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold py-6 text-lg">
                         BOOK THIS TRIP
                       </Button>
                     }
@@ -150,18 +150,18 @@ export default function MikumiSafariPage() {
       {/* Itinerary Section */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-8 text-center">
             Full Day Itinerary
           </h2>
 
           <Card className="overflow-hidden">
-            <div className="bg-blue-season text-white p-4 sm:p-6">
+            <div className="bg-velocity-navy text-white p-4 sm:p-6">
               <h3 className="text-2xl font-display font-bold">Full Day Mikumi Trip</h3>
             </div>
             <CardContent className="p-6">
               <div className="space-y-6">
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">5:00 AM - Early Morning Departure</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">5:00 AM - Early Morning Departure</h4>
                   <p className="text-gray-600">
                     Early morning hotel pick-up (approximately 5:00 AM) and transfer to Zanzibar Airport. Check in for
                     your domestic flight to Mikumi National Park.
@@ -169,7 +169,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">6:30 AM - Flight to Mikumi</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">6:30 AM - Flight to Mikumi</h4>
                   <p className="text-gray-600">
                     Board your domestic flight to Mikumi National Park (approximately 1 to 1.5 hours). Enjoy stunning
                     aerial views of the Tanzanian landscape during your flight.
@@ -177,7 +177,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">
                     8:00 AM - Arrival & Morning Game Drive
                   </h4>
                   <p className="text-gray-600">
@@ -189,7 +189,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">12:00 PM - Bush Lunch</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">12:00 PM - Bush Lunch</h4>
                   <p className="text-gray-600">
                     Enjoy a delicious bush lunch at a scenic picnic site within the park. Relax and take in the
                     beautiful surroundings while enjoying your meal. This is also a great time for photos and to observe
@@ -198,7 +198,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">1:30 PM - Afternoon Game Drive</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">1:30 PM - Afternoon Game Drive</h4>
                   <p className="text-gray-600">
                     Continue with an afternoon game drive exploring different areas of the park. The afternoon light
                     provides excellent photography opportunities, and you may encounter animals you missed in the
@@ -207,7 +207,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">3:30 PM - Return Transfer</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">3:30 PM - Return Transfer</h4>
                   <p className="text-gray-600">
                     In the late afternoon (approximately 3:30 PM), transfer back to the airstrip for your return flight
                     to Zanzibar. Say goodbye to the incredible wildlife and landscapes of Mikumi.
@@ -215,7 +215,7 @@ export default function MikumiSafariPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-blue-season mb-2 text-lg">5:00 PM - Arrival in Zanzibar</h4>
+                  <h4 className="font-semibold text-velocity-navy mb-2 text-lg">5:00 PM - Arrival in Zanzibar</h4>
                   <p className="text-gray-600">
                     Upon arrival at Zanzibar Airport, our driver will transfer you back to your hotel. Reflect on an
                     amazing day filled with wildlife encounters and safari adventure.
@@ -228,12 +228,12 @@ export default function MikumiSafariPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">
             Ready for Your Mikumi Adventure?
           </h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Experience the thrill of an African safari in just one day. Perfect for travelers with limited time who want
             to witness Tanzania's incredible wildlife.
           </p>
@@ -241,7 +241,7 @@ export default function MikumiSafariPage() {
             <BookingModal 
               tourName="Mikumi Day Trip Safari" 
               trigger={
-                <Button size="lg" className="bg-golden hover:bg-golden/90 text-white font-semibold px-8 py-6 text-lg">
+                <Button size="lg" className="bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold px-8 py-6 text-lg">
                   BOOK THIS TRIP
                 </Button>
               }
@@ -250,7 +250,7 @@ export default function MikumiSafariPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-blue-season font-semibold px-8 py-6 text-lg bg-transparent"
+                className="border-white text-white hover:bg-white hover:text-velocity-navy font-semibold px-8 py-6 text-lg bg-transparent"
               >
                 View All Packages
               </Button>

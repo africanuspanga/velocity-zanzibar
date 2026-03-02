@@ -10,13 +10,13 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "3 Days Serengeti Safari & Hot Air Balloon from Zanzibar - $2,793 | ZANZIONE TOURS",
+  title: "3 Days Serengeti Safari & Hot Air Balloon from Zanzibar - $2,793 | Velocity Zanzibar Tours & Safaris",
   description:
     "Ultimate Serengeti adventure with hot air balloon safari at sunrise. Witness wildlife from the sky, enjoy game drives, night safari, and bush breakfast. Unforgettable 3-day package from Zanzibar.",
 }
 
 export default function SerengetiBalloonSafariPage() {
-  const whatsappNumber = "255628734126"
+  const whatsappNumber = "255682025257"
   const message = encodeURIComponent(
     "Hello! I'm interested in booking the 3 Days Serengeti Safari & Hot Air Balloon from Zanzibar ($2,793 per person). Can you provide more details?"
   )
@@ -29,7 +29,7 @@ export default function SerengetiBalloonSafariPage() {
       {/* Hero Section */}
       <section className="relative h-[50vh] sm:h-[60vh] flex items-center justify-center">
         <Image
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/serengeti-VUxSGtAmLFsVZH7cx67afMN8rT2oBn.jpg"
+          src="/velcoity zanzibar images/hotbaloon.jpg"
           alt="Serengeti Hot Air Balloon Safari"
           fill
           className="object-cover"
@@ -62,7 +62,7 @@ export default function SerengetiBalloonSafariPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="flex text-golden">
+              <div className="flex text-velocity-orange">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-5 h-5 fill-current" />
                 ))}
@@ -70,7 +70,7 @@ export default function SerengetiBalloonSafariPage() {
               <span className="text-gray-600">5 Stars Rated</span>
             </div>
             <div className="text-center sm:text-right">
-              <p className="text-3xl sm:text-4xl font-bold text-golden">$2,793</p>
+              <p className="text-3xl sm:text-4xl font-bold text-velocity-orange">$2,793</p>
               <p className="text-gray-600">Per Adult</p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function SerengetiBalloonSafariPage() {
             <div className="lg:col-span-2 space-y-8">
               {/* Overview */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">Overview</h2>
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">Overview</h2>
                 <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
                   <p>
                     Join our 3 days safari to Serengeti National Park which starts from Zanzibar, this safari is filled
@@ -102,11 +102,11 @@ export default function SerengetiBalloonSafariPage() {
 
               {/* Itinerary */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">Itinerary</h2>
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">Itinerary</h2>
                 <div className="space-y-6">
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Day 1: Arrival & Start Serengeti Safari
                       </h3>
                       <ul className="space-y-2 text-gray-600 leading-relaxed">
@@ -129,9 +129,9 @@ export default function SerengetiBalloonSafariPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Day 2: Full-Day Serengeti Safari</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Day 2: Full-Day Serengeti Safari</h3>
                       <ul className="space-y-2 text-gray-600 leading-relaxed">
                         <li>
                           • Enjoy a leisurely breakfast before setting off for another exciting day of game driving in a
@@ -146,9 +146,9 @@ export default function SerengetiBalloonSafariPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Day 3: Serengeti Hot Air Balloon Safari & Return
                       </h3>
                       <ul className="space-y-2 text-gray-600 leading-relaxed">
@@ -173,17 +173,17 @@ export default function SerengetiBalloonSafariPage() {
             <div className="lg:col-span-1">
               <div className="sticky top-4 space-y-6">
                 {/* Pricing Card */}
-                <Card className="border-2 border-golden">
+                <Card className="border-2 border-velocity-orange">
                   <CardContent className="p-6">
-                    <h3 className="text-2xl font-bold text-blue-season mb-4">Tour Prices</h3>
+                    <h3 className="text-2xl font-bold text-velocity-navy mb-4">Tour Prices</h3>
                     <div className="space-y-3 mb-6">
                       <div className="flex justify-between items-center pb-3 border-b">
                         <span className="text-gray-600">Price per Adult</span>
-                        <span className="text-2xl font-bold text-golden">$2,793</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$2,793</span>
                       </div>
                       <div className="flex justify-between items-center">
                         <span className="text-gray-600">Price per Kid (3-9 Years)</span>
-                        <span className="text-2xl font-bold text-golden">$1,225</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$1,225</span>
                       </div>
                     </div>
                     <p className="text-sm text-gray-500 mb-6">Price per person</p>
@@ -197,7 +197,7 @@ export default function SerengetiBalloonSafariPage() {
                 {/* Inclusions */}
                 <Card>
                   <CardContent className="p-6">
-                    <h3 className="text-xl font-bold text-blue-season mb-4">Price Includes</h3>
+                    <h3 className="text-xl font-bold text-velocity-navy mb-4">Price Includes</h3>
                     <ul className="space-y-3">
                       {[
                         "Roundtrip flight from Zanzibar to Arusha",
@@ -225,12 +225,12 @@ export default function SerengetiBalloonSafariPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">
             Ready for the Ultimate Serengeti Experience?
           </h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Book your Serengeti safari with hot air balloon today and experience the park from both land and sky in this once-in-a-lifetime adventure.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -242,7 +242,7 @@ export default function SerengetiBalloonSafariPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-white text-blue-season hover:bg-gray-100 font-semibold px-8 py-4"
+                className="bg-white text-velocity-navy hover:bg-gray-100 font-semibold px-8 py-4"
               >
                 <ArrowLeft className="w-5 h-5 mr-2" />
                 View All Packages

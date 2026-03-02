@@ -38,11 +38,11 @@
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
 
-  /* ZANZIONE TOURS & TRAVELS brand colors */
-  --blue-season-primary: #103968;
-  --blue-season-secondary: #f7a10d;
-  --blue-season-light: #f8fafc;
-  --blue-season-dark: #0f172a;
+  /* VELOCITY ZANZIBAR TOURS & SAFARIS brand colors */
+  --velocity-navy: #091d2b;
+  --velocity-orange: #f16c20;
+  --velocity-light: #f8fafc;
+  --velocity-dark: #0a1628;
 }
 
 .dark {
@@ -140,20 +140,37 @@
     font-family: var(--font-poppins);
   }
 
+  .text-velocity-navy {
+    color: var(--velocity-navy);
+  }
+
+  .text-velocity-orange {
+    color: var(--velocity-orange);
+  }
+
+  .bg-velocity-navy {
+    background-color: var(--velocity-navy);
+  }
+
+  .bg-velocity-orange {
+    background-color: var(--velocity-orange);
+  }
+
+  /* Legacy class names for backward compatibility during transition */
   .text-blue-season {
-    color: var(--blue-season-primary);
+    color: var(--velocity-navy);
   }
 
   .text-golden {
-    color: var(--blue-season-secondary);
+    color: var(--velocity-orange);
   }
 
   .bg-blue-season {
-    background-color: var(--blue-season-primary);
+    background-color: var(--velocity-navy);
   }
 
   .bg-golden {
-    background-color: var(--blue-season-secondary);
+    background-color: var(--velocity-orange);
   }
 
   /* Added mobile-specific optimizations */

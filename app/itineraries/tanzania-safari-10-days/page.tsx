@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "10 Days Tanzania Safari Package - Complete Northern Circuit Tour | ZANZIONE TOURS",
+  title: "10 Days Tanzania Safari Package - Complete Northern Circuit Tour | Velocity Zanzibar Tours & Safaris",
   description:
     "Unforgettable 10-day safari across Tanzania's breathtaking northern parks. From Tarangire and Lake Manyara to expansive Serengeti and majestic Ngorongoro Crater with Wildebeest Migration viewing.",
 }
@@ -27,7 +27,7 @@ export default function TanzaniaSafari10Days() {
       {/* Hero Section */}
       <section className="relative h-[50vh] sm:h-[60vh] flex items-center justify-center">
         <Image
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-93469821-612x612-QhIAeWpzjALB7ZnlEHegynJmpCGhfS.jpg"
+          src="/velcoity zanzibar images/TARANGIRE.jpg"
           alt="10 Days Tanzania Safari"
           fill
           className="object-cover"
@@ -49,22 +49,22 @@ export default function TanzaniaSafari10Days() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
             <div className="flex flex-col items-center">
-              <Clock className="w-8 h-8 text-blue-season mb-2" />
+              <Clock className="w-8 h-8 text-velocity-navy mb-2" />
               <p className="font-semibold text-gray-900">Duration</p>
               <p className="text-gray-600">10 Days / 9 Nights</p>
             </div>
             <div className="flex flex-col items-center">
-              <Users className="w-8 h-8 text-blue-season mb-2" />
+              <Users className="w-8 h-8 text-velocity-navy mb-2" />
               <p className="font-semibold text-gray-900">Group Size</p>
               <p className="text-gray-600">Private Safari</p>
             </div>
             <div className="flex flex-col items-center">
-              <MapPin className="w-8 h-8 text-blue-season mb-2" />
+              <MapPin className="w-8 h-8 text-velocity-navy mb-2" />
               <p className="font-semibold text-gray-900">Parks Visited</p>
               <p className="text-gray-600">5 Parks + Cultural Tour</p>
             </div>
             <div className="flex flex-col items-center">
-              <div className="text-3xl font-bold text-golden mb-2">$3,720</div>
+              <div className="text-3xl font-bold text-velocity-orange mb-2">$3,720</div>
               <p className="font-semibold text-gray-900">Price</p>
               <p className="text-gray-600">Per Person</p>
             </div>
@@ -84,7 +84,7 @@ export default function TanzaniaSafari10Days() {
             </Link>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">Safari Overview</h2>
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">Safari Overview</h2>
           <div className="prose max-w-none text-gray-600 leading-relaxed space-y-4">
             <p className="text-lg">
               Embark on an unforgettable 10-day safari across Tanzania's most breathtaking northern parks. From the
@@ -100,14 +100,14 @@ export default function TanzaniaSafari10Days() {
       {/* Detailed Itinerary */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-8 text-center">
             Day-by-Day Itinerary
           </h2>
 
           <div className="space-y-6">
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 1: Arrival in Tanzania</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 1: Arrival in Tanzania</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Upon your arrival at Kilimanjaro International Airport, your friendly guide will meet you with a big
                   welcome! From there, you'll be picked up from the Airport to your hotel, where you can unwind and immerse
@@ -118,7 +118,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 2: Arusha National Park</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 2: Arusha National Park</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Begin your safari with a game drive through Arusha National Park, renowned for its stunning views and
                   diverse wildlife. Keep an eye out for the rare black and white Colobus monkey, colorful birds like the
@@ -129,7 +129,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 3: Tarangire National Park</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 3: Tarangire National Park</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Head to Tarangire National Park, famous for its massive herds of elephants and iconic baobab trees.
                   During the dry season, animals flock to the Tarangire River, the park's lifeline. Watch as elephants
@@ -140,7 +140,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 4: Lake Manyara National Park</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 4: Lake Manyara National Park</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Explore Lake Manyara National Park, nestled along the Great Rift Valley. Its diverse ecosystems attract a
                   variety of animals, from monkeys in the lush rainforests to flamingos on the shimmering lake. Don't miss
@@ -151,7 +151,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 5: Serengeti National Park</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 5: Serengeti National Park</h3>
                 <p className="text-gray-600 leading-relaxed">
                   After breakfast, drive to Serengeti National Park, passing through the Ngorongoro Conservation Area. The
                   four-hour journey brings you to the main gate where you'll enjoy a packed lunch before an exciting game
@@ -162,7 +162,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 6: Full Day in Serengeti</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 6: Full Day in Serengeti</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Start early to maximize game-viewing opportunities. Your guide will take you to the best locations for
                   wildlife sightings. Spend time at the Hippo Pool and witness lions, wildebeest, zebras, and other animals
@@ -173,7 +173,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 7: Serengeti to Ngorongoro Crater</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 7: Serengeti to Ngorongoro Crater</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Wake up early for a sunrise game drive, catching the Serengeti's wildlife at its most active. Return to
                   camp for brunch before heading to Ngorongoro Crater. Spend the night near the crater, preparing for
@@ -184,7 +184,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 8: Ngorongoro Crater</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 8: Ngorongoro Crater</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Descend into the worldwide known Ngorongoro Crater, a UNESCO World Heritage Site. Home to lions, zebras,
                   buffalo, and the rare black rhino, this crater offers an exceptional safari experience with stunning
@@ -195,7 +195,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 9: Lake Eyasi & The Hadzabe Tribe</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 9: Lake Eyasi & The Hadzabe Tribe</h3>
                 <p className="text-gray-600 leading-relaxed">
                   Rise early for an extraordinary day with the Hadzabe tribe, one of Africa's last true hunter gatherer
                   communities. Immerse yourself in their daily activities and visit the tranquil Lake Eyasi before returning
@@ -206,7 +206,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-2xl font-bold text-blue-season mb-4">Day 10: Departure</h3>
+                <h3 className="text-2xl font-bold text-velocity-navy mb-4">Day 10: Departure</h3>
                 <p className="text-gray-600 leading-relaxed">
                   After breakfast and leisure time at the lodge, your guide will escort you to Kilimanjaro International
                   Airport. Consider extending your adventure with a trip to Zanzibar Islands for a relaxing beach escape.
@@ -220,22 +220,22 @@ export default function TanzaniaSafari10Days() {
       {/* Pricing */}
       <section className="py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-8 text-center">
             Package Pricing
           </h2>
 
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-blue-season mb-4">Lodge Safari</h3>
+                <h3 className="text-xl font-bold text-velocity-navy mb-4">Lodge Safari</h3>
                 <div className="space-y-3">
                   <div className="flex justify-between items-center border-b pb-2">
                     <span className="text-gray-600">Price per Adult</span>
-                    <span className="text-2xl font-bold text-golden">$3,720</span>
+                    <span className="text-2xl font-bold text-velocity-orange">$3,720</span>
                   </div>
                   <div className="flex justify-between items-center border-b pb-2">
                     <span className="text-gray-600">Price per Child (3-9 yrs)</span>
-                    <span className="text-xl font-bold text-golden">$1,750</span>
+                    <span className="text-xl font-bold text-velocity-orange">$1,750</span>
                   </div>
                   <p className="text-sm text-gray-500 italic mt-4">
                     *Price is per person for a group of two. Rate decreases as group size increases.
@@ -246,15 +246,15 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-blue-season mb-4">Camping Safari</h3>
+                <h3 className="text-xl font-bold text-velocity-navy mb-4">Camping Safari</h3>
                 <div className="space-y-3">
                   <div className="flex justify-between items-center border-b pb-2">
                     <span className="text-gray-600">Price per Adult</span>
-                    <span className="text-2xl font-bold text-golden">$3,050</span>
+                    <span className="text-2xl font-bold text-velocity-orange">$3,050</span>
                   </div>
                   <div className="flex justify-between items-center border-b pb-2">
                     <span className="text-gray-600">Price per Child (3-9 yrs)</span>
-                    <span className="text-xl font-bold text-golden">$2,080</span>
+                    <span className="text-xl font-bold text-velocity-orange">$2,080</span>
                   </div>
                   <p className="text-sm text-gray-500 italic mt-4">
                     *Price is per person for a group of two. Rate decreases as group size increases.
@@ -276,7 +276,7 @@ export default function TanzaniaSafari10Days() {
           <div className="grid md:grid-cols-2 gap-8">
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-blue-season mb-4">Package Includes</h3>
+                <h3 className="text-xl font-bold text-velocity-navy mb-4">Package Includes</h3>
                 <ul className="space-y-3">
                   {[
                     "All Park fees",
@@ -299,7 +299,7 @@ export default function TanzaniaSafari10Days() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-blue-season mb-4">Not Included</h3>
+                <h3 className="text-xl font-bold text-velocity-navy mb-4">Not Included</h3>
                 <ul className="space-y-3">
                   {[
                     "International flights",
@@ -322,10 +322,10 @@ export default function TanzaniaSafari10Days() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">Ready to Book Your Safari?</h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Contact us today to reserve your 10-day Tanzania Safari adventure. Our team is ready to help you plan the
             ultimate wildlife and cultural experience across Tanzania's northern circuit.
           </p>
@@ -339,7 +339,7 @@ export default function TanzaniaSafari10Days() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-white text-blue-season hover:bg-gray-100 font-semibold px-8 py-4 w-full sm:w-auto"
+                className="bg-white text-velocity-navy hover:bg-gray-100 font-semibold px-8 py-4 w-full sm:w-auto"
               >
                 View All Packages
               </Button>

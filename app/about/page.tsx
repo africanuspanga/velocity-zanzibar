@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Users, Award, Globe, Heart } from "lucide-react"
 import BookingModal from "@/components/booking-modal"
+import OceanSeparator from "@/components/ocean-separator"
 
 export default function AboutPage() {
   return (
@@ -12,10 +13,10 @@ export default function AboutPage() {
       <Navigation />
 
       {/* Hero Section */}
-      <section className="relative h-96 bg-gradient-to-r from-blue-600 to-teal-600 flex items-center justify-center">
+      <section className="relative h-96 bg-gradient-to-r from-[#091d2b] to-[#1a3a52] flex items-center justify-center">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
-          <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">About ZANZIONE TOURS & TRAVELS</h1>
+          <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">About Velocity Zanzibar Tours & Safaris</h1>
           <p className="text-xl md:text-2xl leading-relaxed">
             Your trusted partner for authentic East African adventures since our founding in Stone Town
           </p>
@@ -27,10 +28,10 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-display font-bold text-blue-season mb-6">Our Story</h2>
+              <h2 className="text-4xl font-display font-bold text-velocity-navy mb-6">Our Story</h2>
               <div className="space-y-6 text-gray-600 leading-relaxed">
                 <p>
-                  Born in the historic Shangani area of Stone Town, Zanzibar, ZANZIONE TOURS & TRAVELS emerged from a
+                  Born in the historic Stone Town, Zanzibar, Velocity Zanzibar Tours & Safaris emerged from a
                   passion for sharing the incredible beauty and rich culture of East Africa with travelers from around
                   the world. Our journey began with a simple mission: to create authentic, transformative experiences
                   that connect people with the soul of this magnificent region.
@@ -49,8 +50,8 @@ export default function AboutPage() {
               </div>
             </div>
             <div
-              className="h-96 bg-cover bg-center rounded-lg"
-              style={{ backgroundImage: "url(/images/aerial-zanzibar.jpg)" }}
+              className="h-96 bg-cover bg-center rounded-lg shadow-lg"
+              style={{ backgroundImage: "url(/aboout us section.webp)" }}
             >
               <div className="h-full bg-black/20 rounded-lg flex items-end">
                 <div className="p-6 text-white">
@@ -66,7 +67,7 @@ export default function AboutPage() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-display font-bold text-blue-season mb-6">Our Values</h2>
+            <h2 className="text-4xl font-display font-bold text-velocity-navy mb-6">Our Values</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               These core values guide everything we do, from planning your itinerary to ensuring your safety and
               satisfaction.
@@ -76,10 +77,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <Card className="text-center p-8 hover:shadow-lg transition-shadow">
               <CardContent className="space-y-4">
-                <div className="w-16 h-16 bg-golden/10 rounded-full flex items-center justify-center mx-auto">
-                  <Heart className="w-8 h-8 text-golden" />
+                <div className="w-16 h-16 bg-velocity-orange/10 rounded-full flex items-center justify-center mx-auto">
+                  <Heart className="w-8 h-8 text-velocity-orange" />
                 </div>
-                <h3 className="text-xl font-display font-semibold text-blue-season">Authenticity</h3>
+                <h3 className="text-xl font-display font-semibold text-velocity-navy">Authenticity</h3>
                 <p className="text-gray-600 text-sm">
                   We create genuine experiences that showcase the real East Africa, not tourist facades.
                 </p>
@@ -88,10 +89,10 @@ export default function AboutPage() {
 
             <Card className="text-center p-8 hover:shadow-lg transition-shadow">
               <CardContent className="space-y-4">
-                <div className="w-16 h-16 bg-golden/10 rounded-full flex items-center justify-center mx-auto">
-                  <Users className="w-8 h-8 text-golden" />
+                <div className="w-16 h-16 bg-velocity-orange/10 rounded-full flex items-center justify-center mx-auto">
+                  <Users className="w-8 h-8 text-velocity-orange" />
                 </div>
-                <h3 className="text-xl font-display font-semibold text-blue-season">Community</h3>
+                <h3 className="text-xl font-display font-semibold text-velocity-navy">Community</h3>
                 <p className="text-gray-600 text-sm">
                   We support local communities and ensure tourism benefits the people who call this region home.
                 </p>
@@ -100,10 +101,10 @@ export default function AboutPage() {
 
             <Card className="text-center p-8 hover:shadow-lg transition-shadow">
               <CardContent className="space-y-4">
-                <div className="w-16 h-16 bg-golden/10 rounded-full flex items-center justify-center mx-auto">
-                  <Award className="w-8 h-8 text-golden" />
+                <div className="w-16 h-16 bg-velocity-orange/10 rounded-full flex items-center justify-center mx-auto">
+                  <Award className="w-8 h-8 text-velocity-orange" />
                 </div>
-                <h3 className="text-xl font-display font-semibold text-blue-season">Excellence</h3>
+                <h3 className="text-xl font-display font-semibold text-velocity-navy">Excellence</h3>
                 <p className="text-gray-600 text-sm">
                   We strive for perfection in every detail, from planning to execution of your adventure.
                 </p>
@@ -112,10 +113,10 @@ export default function AboutPage() {
 
             <Card className="text-center p-8 hover:shadow-lg transition-shadow">
               <CardContent className="space-y-4">
-                <div className="w-16 h-16 bg-golden/10 rounded-full flex items-center justify-center mx-auto">
-                  <Globe className="w-8 h-8 text-golden" />
+                <div className="w-16 h-16 bg-velocity-orange/10 rounded-full flex items-center justify-center mx-auto">
+                  <Globe className="w-8 h-8 text-velocity-orange" />
                 </div>
-                <h3 className="text-xl font-display font-semibold text-blue-season">Sustainability</h3>
+                <h3 className="text-xl font-display font-semibold text-velocity-navy">Sustainability</h3>
                 <p className="text-gray-600 text-sm">
                   We're committed to responsible tourism that preserves the environment for future generations.
                 </p>
@@ -126,7 +127,7 @@ export default function AboutPage() {
       </section>
 
       {/* Certifications & Partnerships */}
-      <section className="py-20 bg-blue-season text-white">
+      <section className="py-20 bg-velocity-navy text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-display font-bold mb-6">Certifications & Partnerships</h2>
@@ -138,7 +139,7 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="w-16 h-16 bg-golden rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-velocity-orange rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-display font-semibold mb-2">Licensed Tour Operator</h3>
@@ -146,7 +147,7 @@ export default function AboutPage() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-golden rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-velocity-orange rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-display font-semibold mb-2">TATO Member</h3>
@@ -154,7 +155,7 @@ export default function AboutPage() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-golden rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-velocity-orange rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-display font-semibold mb-2">Safety Certified</h3>
@@ -162,7 +163,7 @@ export default function AboutPage() {
             </div>
 
             <div className="text-center">
-              <div className="w-16 h-16 bg-golden rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-velocity-orange rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-lg font-display font-semibold mb-2">Eco-Tourism</h3>
@@ -173,7 +174,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-golden">
+      <section className="py-20 bg-velocity-orange">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-display font-bold text-white mb-6">Ready to Experience East Africa?</h2>
           <p className="text-xl text-white/90 mb-8">
@@ -183,7 +184,7 @@ export default function AboutPage() {
             <BookingModal
               tourName="General Inquiry / Custom Tour"
               trigger={
-                <Button size="lg" className="bg-blue-season hover:bg-blue-season/90 text-white font-semibold px-8 py-4">
+                <Button size="lg" className="bg-velocity-navy hover:bg-velocity-navy/90 text-white font-semibold px-8 py-4">
                   BOOK A TOUR
                 </Button>
               }
@@ -192,6 +193,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <OceanSeparator />
       <Footer />
       <WhatsAppFloat />
     </div>

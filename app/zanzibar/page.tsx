@@ -2,6 +2,7 @@ import Navigation from "@/components/navigation"
 import WhatsAppFloat from "@/components/whatsapp-float"
 import Footer from "@/components/footer"
 import BookingModal from "@/components/booking-modal"
+import OceanSeparator from "@/components/ocean-separator"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Clock, Users } from 'lucide-react'
@@ -13,11 +14,11 @@ const zanzibarTours = [
   {
     id: 1,
     title: "Safari Blue Day Trip",
-    image: "/images/tours/safari-blue-day.jpg",
+    image: "/velcoity zanzibar images/safari-blue-1.webp",
     duration: "Full Day",
     groupSize: "4-20 people",
-    price: "$40",
-    slug: "SafariBlueTour", // Added slug for Safari Blue detail page
+    price: "$50",
+    slug: "SafariBlueTour",
     description:
       "Sail on traditional dhows to pristine sandbanks and enjoy the ultimate marine adventure with snorkeling, swimming, and a seafood feast.",
     highlights: [
@@ -31,10 +32,10 @@ const zanzibarTours = [
   {
     id: 2,
     title: "Stone Town Tour",
-    image: "/images/tours/stone-town-tour.jpg",
+    image: "/velcoity zanzibar images/stone tour.jpg",
     duration: "Half Day",
     groupSize: "2-12 people",
-    price: "$25",
+    price: "$35",
     slug: "StoneTownTour",
     description:
       "Explore the UNESCO World Heritage site with its narrow alleys, historic buildings, and vibrant markets. Discover the cultural heart of Zanzibar.",
@@ -49,10 +50,10 @@ const zanzibarTours = [
   {
     id: 3,
     title: "Prison Island Boat Trip",
-    image: "/images/tours/prison-island.jpg",
+    image: "/velcoity zanzibar images/Prison Island.webp",
     duration: "Half Day",
     groupSize: "2-15 people",
-    price: "$30",
+    price: "$55",
     slug: "PrisonIslandTour",
     description:
       "Visit the historic Changuu Island to learn about its fascinating past and meet the famous giant Aldabra tortoises, some over 100 years old.",
@@ -67,10 +68,10 @@ const zanzibarTours = [
   {
     id: 4,
     title: "Nakupenda Sandbank Tour",
-    image: "/images/tours/nakupenda-sandbank.jpg",
+    image: "/velcoity zanzibar images/Prison-Island-Nakupenda-Sandbank-6-845x684.webp",
     duration: "Half Day",
     groupSize: "4-20 people",
-    price: "$49",
+    price: "$75",
     slug: "NakupendaSandbankTour",
     description:
       "Escape to a pristine white sand paradise in the middle of the ocean. Perfect for relaxation, swimming, and enjoying fresh seafood.",
@@ -85,10 +86,10 @@ const zanzibarTours = [
   {
     id: 5,
     title: "Spice Farm Tour",
-    image: "/images/tours/spice-tour.jpg",
+    image: "/velcoity zanzibar images/spice tour.jpg",
     duration: "Half Day",
     groupSize: "2-15 people",
-    price: "$25",
+    price: "$15",
     slug: "SpiceFarmTour",
     description:
       "Discover why Zanzibar is called the 'Spice Island' with visits to working spice plantations where you'll see, smell, and taste exotic spices.",
@@ -103,11 +104,11 @@ const zanzibarTours = [
   {
     id: 6,
     title: "Jozani Forest Tour",
-    image: "/images/tours/jozani-forest.jpg",
+    image: "/velcoity zanzibar images/jozani forest.webp",
     duration: "Half Day",
     groupSize: "2-15 people",
     price: "$30",
-    slug: "JozaniForestTour", // Added slug for Jozani Forest detail page
+    slug: "JozaniForestTour",
     description:
       "Explore Zanzibar's indigenous forest and meet the rare Red Colobus monkeys found nowhere else on Earth. A nature lover's paradise with guided forest walks.",
     highlights: [
@@ -121,11 +122,11 @@ const zanzibarTours = [
   {
     id: 7,
     title: "Salaam Cave",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Salam%20Cave-maSMMXqzhTperq8CvQZOv47LUaKQYl.jpeg",
+    image: "/velcoity zanzibar images/community .jpg",
     duration: "Half Day",
     groupSize: "2-25 people",
-    price: "$25",
-    slug: "SalaamCave", // Added slug for detail page
+    price: "$40",
+    slug: "SalaamCave",
     description:
       "Experience the unique sea turtle sanctuary in this natural coral grotto. Swim alongside rescued sea turtles in crystal-clear saltwater pools and support vital conservation efforts.",
     highlights: [
@@ -139,7 +140,7 @@ const zanzibarTours = [
   {
     id: 8,
     title: "Kizimkazi Dolphins Tour",
-    image: "/images/tours/kizimkazi-dolphin.jpg",
+    image: "/velcoity zanzibar images/Kizimkazi-Dolphins-2-845x684.webp",
     duration: "Half Day",
     groupSize: "2-12 people",
     price: "$35",
@@ -157,10 +158,10 @@ const zanzibarTours = [
   {
     id: 9,
     title: "Mtende Beach",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Mtende%20Beach-6BjUwLXrLo6prVoiEffWsirJQT11vW.jpeg",
+    image: "/velcoity zanzibar images/beaches.jpg",
     duration: "Half Day",
     groupSize: "2-25 people",
-    price: "$15",
+    price: "$20",
     slug: "MtendeBeach",
     description:
       "Discover Zanzibar's secret, picturesque cove with dramatic rock formations and extreme tidal displays. Perfect for those seeking authentic, tranquil atmosphere away from the crowds.",
@@ -175,11 +176,11 @@ const zanzibarTours = [
   {
     id: 10,
     title: "Maalum Cave",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Maalum%20Cave-7PuunGmAhTkHZ7MtEO0Mzjuf7H5N4x.jpeg",
+    image: "/velcoity zanzibar images/cultural tours.webp",
     duration: "Half Day",
     groupSize: "2-25 people",
-    price: "$27",
-    slug: "MaalumCave", // Added slug for detail page
+    price: "$30",
+    slug: "MaalumCave",
     description:
       "Discover Zanzibar's hidden oasis featuring a stunning natural limestone cave with crystal-clear freshwater pools. Perfect for swimming and geological exploration in a serene jungle setting.",
     highlights: [
@@ -196,8 +197,8 @@ const zanzibarTours = [
     image: "/images/tours/the-rock-restaurant.jpg",
     duration: "Half Day",
     groupSize: "2-8 people",
-    price: "$45",
-    slug: "TheRockRestaurant", // Added slug for The Rock Restaurant detail page
+    price: "$50",
+    slug: "TheRockRestaurant",
     description:
       "Dine at the world-famous restaurant built on a rock in the Indian Ocean. An iconic Zanzibar experience combining great food with stunning views.",
     highlights: [
@@ -211,10 +212,10 @@ const zanzibarTours = [
   {
     id: 12,
     title: "Mnemba Island Tour",
-    image: "/images/tours/mnemba-island.jpg",
+    image: "/velcoity zanzibar images/mnemba.webp",
     duration: "Half Day",
     groupSize: "2-12 people",
-    price: "$42",
+    price: "$50",
     slug: "MnembaIslandTour",
     description:
       "Discover pristine coral reefs and swim in crystal-clear waters around this protected marine sanctuary. Perfect for snorkeling enthusiasts and marine life lovers.",
@@ -229,10 +230,10 @@ const zanzibarTours = [
   {
     id: 13,
     title: "Sunset Dhow Cruise",
-    image: "/images/tours/sunset-dhow.jpg",
+    image: "/velcoity zanzibar images/sunset 2.jpg",
     duration: "Half Day",
     groupSize: "2-20 people",
-    price: "$35",
+    price: "$40",
     slug: "SunsetDhowCruise",
     description:
       "Sail into the golden hour aboard a traditional dhow and watch the spectacular Zanzibar sunset paint the sky in brilliant colors.",
@@ -247,19 +248,19 @@ const zanzibarTours = [
 ]
 
 export const metadata: Metadata = {
-  title: "Zanzibar Island Tours - Stone Town, Safari Blue, Spice Tours & Dolphin Adventures",
+  title: "Zanzibar Island Tours - Stone Town, Safari Blue, Spice Tours & Dolphin Adventures | Velocity Zanzibar",
   description:
-    "Explore Zanzibar's best experiences: UNESCO Stone Town tours, Safari Blue trips, pristine sandbanks, dolphin swimming, spice farm visits, Jozani Forest, and sunset dhow cruises. Book authentic island adventures with local expert guides.",
+    "Explore Zanzibar's best experiences: UNESCO Stone Town tours, Safari Blue trips, pristine sandbanks, dolphin swimming, spice farm visits, Jozani Forest, and sunset dhow cruises. Book authentic island adventures with Velocity Zanzibar Tours & Safaris.",
   keywords:
-    "Zanzibar tours, Stone Town tour, Safari Blue, Nakupenda sandbank, Prison Island, spice tour, Jozani Forest, Kizimkazi dolphins, sunset cruise, Mnemba Island snorkeling, The Rock Restaurant",
+    "Zanzibar tours, Stone Town tour, Safari Blue, Nakupenda sandbank, Prison Island, spice tour, Jozani Forest, Kizimkazi dolphins, sunset cruise, Mnemba Island snorkeling, The Rock Restaurant, Velocity Zanzibar",
   openGraph: {
-    title: "Zanzibar Island Tours - Experience the Spice Island",
+    title: "Zanzibar Island Tours - Experience the Spice Island | Velocity Zanzibar",
     description:
       "From Stone Town's historic alleys to pristine beaches and vibrant marine life - discover authentic Zanzibar experiences.",
-    url: "https://www.zanzionetours.com/zanzibar",
+    url: "https://www.velocityzanzibar.com/zanzibar",
     images: [
       {
-        url: "/images/zanzibar-beach.jpg",
+        url: "/velcoity zanzibar images/beaches.jpg",
         width: 1200,
         height: 630,
         alt: "Zanzibar Island Paradise",
@@ -267,7 +268,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://www.zanzionetours.com/zanzibar",
+    canonical: "https://www.velocityzanzibar.com/zanzibar",
   },
 }
 
@@ -277,7 +278,7 @@ export default function ZanzibarPage() {
       <Navigation />
 
       {/* Hero Section */}
-      <section className="relative h-96 bg-gradient-to-r from-blue-600 to-blue-800 flex items-center justify-center">
+      <section className="relative h-96 bg-gradient-to-r from-[#091d2b] to-[#1a3a52] flex items-center justify-center">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
           <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">Zanzibar Island Tours</h1>
@@ -291,7 +292,7 @@ export default function ZanzibarPage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-display font-bold text-blue-season mb-6">Unique Zanzibar Experiences</h2>
+            <h2 className="text-4xl font-display font-bold text-velocity-navy mb-6">Unique Zanzibar Experiences</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               From pristine beaches to cultural treasures, each tour offers a unique window into Zanzibar's incredible
               diversity.
@@ -300,18 +301,18 @@ export default function ZanzibarPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {zanzibarTours.map((tour) => (
-              <Card key={tour.id} className="overflow-hidden hover:shadow-xl transition-shadow">
+              <Card key={tour.id} className="overflow-hidden hover:shadow-xl transition-shadow group">
                 <div className="relative h-48 w-full">
                   <Image
                     src={tour.image || "/placeholder.svg"}
                     alt={tour.title}
                     fill
-                    className="object-cover"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                 </div>
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-display font-bold text-blue-season mb-3">{tour.title}</h3>
+                  <h3 className="text-xl font-display font-bold text-velocity-navy mb-3">{tour.title}</h3>
                   <div className="flex items-center gap-4 mb-3 text-sm text-gray-600">
                     <div className="flex items-center gap-1">
                       <Clock className="w-4 h-4" />
@@ -324,17 +325,17 @@ export default function ZanzibarPage() {
                   </div>
                   {tour.price && (
                     <div className="mb-3">
-                      <p className="text-lg font-semibold text-golden">From {tour.price}</p>
+                      <p className="text-lg font-semibold text-velocity-orange">From {tour.price}</p>
                     </div>
                   )}
                   <p className="text-gray-600 mb-4 text-sm leading-relaxed">{tour.description}</p>
 
                   <div className="mb-4">
-                    <h4 className="font-semibold text-blue-season mb-2 text-sm">Highlights:</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2 text-sm">Highlights:</h4>
                     <ul className="text-xs text-gray-600 space-y-1">
                       {tour.highlights.slice(0, 3).map((highlight, index) => (
                         <li key={index} className="flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 bg-golden rounded-full"></div>
+                          <div className="w-1.5 h-1.5 bg-velocity-orange rounded-full"></div>
                           {highlight}
                         </li>
                       ))}
@@ -345,7 +346,7 @@ export default function ZanzibarPage() {
                     {tour.slug ? (
                       <>
                         <Link href={`/zanzibar/${tour.slug}`} scroll={true} className="flex-1">
-                          <Button variant="outline" className="w-full border-ocean text-ocean hover:bg-ocean hover:text-white">
+                          <Button variant="outline" className="w-full border-velocity-navy text-velocity-navy hover:bg-velocity-navy hover:text-white">
                             View Details
                           </Button>
                         </Link>
@@ -353,7 +354,7 @@ export default function ZanzibarPage() {
                           <BookingModal 
                             tourName={tour.title} 
                             trigger={
-                              <Button className="w-full bg-[#F5A623] hover:bg-[#F5A623]/90 text-white font-bold">
+                              <Button className="w-full bg-velocity-orange hover:bg-velocity-orange/90 text-white font-bold">
                                 BOOK NOW
                               </Button>
                             }
@@ -365,7 +366,7 @@ export default function ZanzibarPage() {
                         <BookingModal 
                           tourName={tour.title} 
                           trigger={
-                            <Button className="w-full bg-[#F5A623] hover:bg-[#F5A623]/90 text-white font-bold">
+                            <Button className="w-full bg-velocity-orange hover:bg-velocity-orange/90 text-white font-bold">
                               BOOK NOW
                             </Button>
                           }
@@ -381,7 +382,7 @@ export default function ZanzibarPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-blue-season text-white">
+      <section className="py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl font-display font-bold mb-6">Ready to Explore Zanzibar?</h2>
           <p className="text-xl text-blue-100 mb-8">
@@ -389,7 +390,7 @@ export default function ZanzibarPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button size="lg" className="bg-golden hover:bg-golden/90 text-white font-semibold px-8 py-4">
+              <Button size="lg" className="bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold px-8 py-4">
                 Customize Your Tour
               </Button>
             </Link>
@@ -397,7 +398,7 @@ export default function ZanzibarPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-blue-season font-semibold px-8 py-4 bg-transparent"
+                className="border-white text-white hover:bg-white hover:text-velocity-navy font-semibold px-8 py-4 bg-transparent"
               >
                 Contact Our Experts
               </Button>
@@ -406,6 +407,7 @@ export default function ZanzibarPage() {
         </div>
       </section>
 
+      <OceanSeparator />
       <Footer />
       <WhatsAppFloat />
     </div>

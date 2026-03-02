@@ -10,13 +10,13 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Selous Day Trip Safari from Zanzibar - $450 | ZANZIONE TOURS",
+  title: "Selous Day Trip Safari from Zanzibar - $450 | Velocity Zanzibar Tours & Safaris",
   description:
     "Unforgettable day trip to Selous Game Reserve (Nyerere National Park), Africa's largest reserve. Experience lions, elephants, giraffes, and stunning Rufiji River landscapes from Zanzibar.",
 }
 
 export default function SelousDayTripPage() {
-  const whatsappNumber = "255628734126"
+  const whatsappNumber = "255682025257"
   const message = encodeURIComponent(
     "Hello! I'm interested in booking the Selous Day Trip Safari from Zanzibar ($450 per person). Can you provide more details?"
   )
@@ -29,7 +29,7 @@ export default function SelousDayTripPage() {
       {/* Hero Section */}
       <section className="relative h-[50vh] sm:h-[60vh] flex items-center justify-center">
         <Image
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/selous-PLPCwmHRaGPCeRtGO4YFWqPzgbbLuj.jpg"
+          src="/velcoity zanzibar images/Nyerere_Np_2.jpg"
           alt="Selous Game Reserve Safari"
           fill
           className="object-cover"
@@ -62,7 +62,7 @@ export default function SelousDayTripPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="flex text-golden">
+              <div className="flex text-velocity-orange">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-5 h-5 fill-current" />
                 ))}
@@ -70,7 +70,7 @@ export default function SelousDayTripPage() {
               <span className="text-gray-600">5 Stars Rated</span>
             </div>
             <div className="text-center sm:text-right">
-              <p className="text-3xl sm:text-4xl font-bold text-golden">$450</p>
+              <p className="text-3xl sm:text-4xl font-bold text-velocity-orange">$450</p>
               <p className="text-gray-600">Per Person (Sharing Vehicle)</p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function SelousDayTripPage() {
             <div className="lg:col-span-2 space-y-8">
               {/* Overview */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">Overview</h2>
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">Overview</h2>
                 <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
                   <p>
                     Embark on an unforgettable day trip from Zanzibar to Selous Game Reserve, a thrilling adventure
@@ -102,13 +102,13 @@ export default function SelousDayTripPage() {
 
               {/* Itinerary */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">
                   Day Trip Itinerary
                 </h2>
                 <div className="space-y-6">
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Early Morning Departure (5:00 AM)</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Early Morning Departure (5:00 AM)</h3>
                       <p className="text-gray-600 leading-relaxed">
                         Your day begins with an early morning flight from Zanzibar to Selous Game Reserve. Our driver
                         will pick you up from your hotel in Zanzibar and drive you to Zanzibar Airport.
@@ -116,9 +116,9 @@ export default function SelousDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Arrival at Zanzibar Airport (6:00 AM)
                       </h3>
                       <p className="text-gray-600 leading-relaxed">
@@ -128,9 +128,9 @@ export default function SelousDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Arrival at Selous Game Reserve (7:20 AM)
                       </h3>
                       <p className="text-gray-600 leading-relaxed">
@@ -142,9 +142,9 @@ export default function SelousDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Lunch Amidst Nature</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Lunch Amidst Nature</h3>
                       <p className="text-gray-600 leading-relaxed">
                         Recharge with a delicious lunch served amidst the beauty of the reserve, providing you with the
                         opportunity to relax and refuel before continuing your safari adventure.
@@ -152,9 +152,9 @@ export default function SelousDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Return to Zanzibar</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Return to Zanzibar</h3>
                       <p className="text-gray-600 leading-relaxed">
                         After a day filled with exploration and wildlife encounters, you'll catch an evening flight back
                         to Zanzibar, concluding your Selous Day Trip. Selous Game Reserve's landscapes are stunning,
@@ -168,7 +168,7 @@ export default function SelousDayTripPage() {
 
               {/* About Selous */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">
                   About Selous Game Reserve
                 </h2>
                 <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
@@ -190,17 +190,17 @@ export default function SelousDayTripPage() {
             <div className="lg:col-span-1">
               <div className="sticky top-4 space-y-6">
                 {/* Pricing Card */}
-                <Card className="border-2 border-golden">
+                <Card className="border-2 border-velocity-orange">
                   <CardContent className="p-6">
-                    <h3 className="text-2xl font-bold text-blue-season mb-4">Tour Prices</h3>
+                    <h3 className="text-2xl font-bold text-velocity-navy mb-4">Tour Prices</h3>
                     <div className="space-y-3 mb-6">
                       <div className="flex justify-between items-center pb-3 border-b">
                         <span className="text-gray-600">Sharing Vehicle</span>
-                        <span className="text-2xl font-bold text-golden">$450</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$450</span>
                       </div>
                       <div className="flex justify-between items-center">
                         <span className="text-gray-600">Private Vehicle</span>
-                        <span className="text-2xl font-bold text-golden">$680</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$680</span>
                       </div>
                     </div>
                     <p className="text-sm text-gray-500 mb-6">Price per person</p>
@@ -214,7 +214,7 @@ export default function SelousDayTripPage() {
                 {/* Inclusions */}
                 <Card>
                   <CardContent className="p-6">
-                    <h3 className="text-xl font-bold text-blue-season mb-4">Price Includes</h3>
+                    <h3 className="text-xl font-bold text-velocity-navy mb-4">Price Includes</h3>
                     <ul className="space-y-3">
                       {[
                         "Roundtrip flight from Zanzibar to Selous/Nyerere National Park",
@@ -241,10 +241,10 @@ export default function SelousDayTripPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">Ready for Your Safari?</h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Book your Selous day trip today and experience Africa's largest game reserve in all its glory.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -256,7 +256,7 @@ export default function SelousDayTripPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-white text-blue-season hover:bg-gray-100 font-semibold px-8 py-4"
+                className="bg-white text-velocity-navy hover:bg-gray-100 font-semibold px-8 py-4"
               >
                 <ArrowLeft className="w-5 h-5 mr-2" />
                 View All Packages

@@ -8,30 +8,32 @@ import Image from "next/image"
 import Link from "next/link"
 import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
+import OceanSeparator from "@/components/ocean-separator"
 
 export const metadata: Metadata = {
-  title: "Safari & Tour Packages - Serengeti, Zanzibar & Mikumi | ZANZIONE TOURS",
+  title: "Safari & Tour Packages - Serengeti, Zanzibar & Mikumi | Velocity Zanzibar",
   description:
     "Explore our curated tour packages including 2-day Serengeti safari with the Great Migration, 5-day Zanzibar beach and culture tour, and Mikumi day trip safari. All-inclusive itineraries with expert guides, accommodation, meals, and unforgettable wildlife experiences in Tanzania.",
   openGraph: {
-    title: "Complete Tour Packages - ZANZIONE TOURS & TRAVELS",
+    title: "Complete Tour Packages - Velocity Zanzibar Tours & Safaris",
     description:
       "Choose from our carefully crafted safari and beach tour packages. From the Serengeti plains to Zanzibar beaches.",
-    url: "https://www.zanzionetours.com/itineraries",
+    url: "https://www.velocityzanzibar.com/itineraries",
   },
   alternates: {
-    canonical: "https://www.zanzionetours.com/itineraries",
+    canonical: "https://www.velocityzanzibar.com/itineraries",
   },
 }
 
+// Updated prices for safari packages (±$10-30 adjustment)
 const packages = [
   {
     id: "mikumi-safari",
     title: "Mikumi Day Trip Safari",
-    price: "$430",
+    price: "$440",
     priceNote: "Per Person",
     duration: "1 Day",
-    image: "/images/packages/mikumi-safari.jpg",
+    image: "/velcoity zanzibar images/Mikumi.jpg",
     description:
       "Full-day flying safari to Mikumi National Park. Experience incredible wildlife viewing including elephants, giraffes, lions, zebras, and more in this accessible Tanzania park.",
     highlights: [
@@ -44,10 +46,10 @@ const packages = [
   {
     id: "zanzibar-tour",
     title: "Zanzibar 5-Day Tour Package",
-    price: "$390",
+    price: "$395",
     priceNote: "Per Person",
     duration: "5 Days / 4 Nights",
-    image: "/images/packages/zanzibar-tour.jpg",
+    image: "/velcoity zanzibar images/beaches.jpg",
     description:
       "Comprehensive exploration of Zanzibar's culture, nature, and beaches. Includes Safari Blue, Jozani Forest, Stone Town tour, Prison Island, spice farms, and The Rock Restaurant.",
     highlights: ["Safari Blue adventure", "Jozani Forest & monkeys", "Stone Town UNESCO site", "Beach relaxation time"],
@@ -55,10 +57,10 @@ const packages = [
   {
     id: "serengeti-safari",
     title: "Serengeti 2 Days 1 Night Safari Package",
-    price: "$1,676",
+    price: "$1,690",
     priceNote: "Per Adult",
     duration: "2 Days / 1 Night",
-    image: "/images/packages/serengeti-safari.jpg",
+    image: "/velcoity zanzibar images/The great migration.jpg",
     description:
       "Experience the magic of Serengeti with a fly-in safari. Witness the Great Migration, spot the Big Five, and enjoy game drives across endless plains. Includes flights from Zanzibar.",
     highlights: [
@@ -71,10 +73,10 @@ const packages = [
   {
     id: "mikumi-day-trip",
     title: "Mikumi Day Trip Safari from Zanzibar",
-    price: "$430",
+    price: "$440",
     priceNote: "Per Person",
     duration: "1 Day",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mikumi-bxYBdPwmmPNbzzdU2RvasPGdoZnptH.jpg",
+    image: "/velcoity zanzibar images/Mikumi.jpg",
     description:
       "Escape to wild Africa with a day trip to Mikumi National Park. Witness giraffes, elephants, wildebeests, lions, zebras, African buffalo in Tanzania's fourth-largest park, just 50 minutes from Zanzibar.",
     highlights: [
@@ -87,10 +89,10 @@ const packages = [
   {
     id: "selous-day-trip",
     title: "Selous Day Trip Safari from Zanzibar",
-    price: "$450",
+    price: "$470",
     priceNote: "Per Person",
     duration: "1 Day",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/selous-PLPCwmHRaGPCeRtGO4YFWqPzgbbLuj.jpg",
+    image: "/velcoity zanzibar images/Nyerere_Np_2.jpg",
     description:
       "Unforgettable day trip to Selous Game Reserve (Nyerere National Park), Africa's largest reserve. Experience remarkable wildlife diversity including lions, elephants, giraffes, and stunning Rufiji River landscapes.",
     highlights: [
@@ -103,10 +105,10 @@ const packages = [
   {
     id: "serengeti-3-days",
     title: "3 Days 2 Nights Serengeti Safari from Zanzibar",
-    price: "$2,048",
+    price: "$2,070",
     priceNote: "Per Adult",
     duration: "3 Days / 2 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/serengeti%20-lSPfjdMgugUtgqOQjyHFkanjYQCjbI.jpg",
+    image: "/velcoity zanzibar images/3-days-2-nights-SERENGETI-PARKU-TARANGIRE-PARKU-NGORONGORO-PARKU-3-845x684.webp",
     description:
       "Experience the magic of Serengeti National Park with this 3-day safari from Zanzibar. World-renowned for breathtaking landscapes and the Big Five, with multiple game drives across diverse ecosystems.",
     highlights: [
@@ -119,10 +121,10 @@ const packages = [
   {
     id: "serengeti-balloon-safari",
     title: "3 Days Serengeti Safari & Hot Air Balloon from Zanzibar",
-    price: "$2,793",
+    price: "$2,820",
     priceNote: "Per Adult",
     duration: "3 Days / 2 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/serengeti-VUxSGtAmLFsVZH7cx67afMN8rT2oBn.jpg",
+    image: "/velcoity zanzibar images/hotbaloon.jpg",
     description:
       "Ultimate Serengeti adventure combining game drives with a magical hot air balloon safari at sunrise. Witness wildlife from the sky, enjoy bush breakfast, and experience unforgettable encounters including night game drives.",
     highlights: [
@@ -135,10 +137,10 @@ const packages = [
   {
     id: "zanzibar-3-days",
     title: "Zanzibar 3 Days 2 Nights Package",
-    price: "$398",
+    price: "$403",
     priceNote: "Per Person",
     duration: "3 Days / 2 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1-mGZVMQ2iZK1EpkoVsQUYgGmAH9CwNP.jpg",
+    image: "/velcoity zanzibar images/2days1night.webp",
     description:
       "Perfect short getaway to Zanzibar. Includes accommodation with breakfast & dinner, Stone Town cultural tour, Spice Farm experience, Prison Island visit, and airport transfers.",
     highlights: [
@@ -151,10 +153,10 @@ const packages = [
   {
     id: "zanzibar-4-days",
     title: "Zanzibar 4 Days 3 Nights Package",
-    price: "$617",
+    price: "$622",
     priceNote: "Per Person",
     duration: "4 Days / 3 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/2-b94hGpun4A1YdQW2nQ8PHk6WqCkm8k.jpg",
+    image: "/velcoity zanzibar images/2days1night a.webp",
     description:
       "Extended Zanzibar experience with dolphin encounters. Includes 3 nights accommodation, Stone Town tour, Spice Farm, Prison Island, Mnemba dolphin swimming & snorkeling.",
     highlights: [
@@ -167,10 +169,10 @@ const packages = [
   {
     id: "zanzibar-5-days",
     title: "Zanzibar 5 Days 4 Nights Package",
-    price: "$740",
+    price: "$745",
     priceNote: "Per Person",
     duration: "5 Days / 4 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3-pkDJR7WXf4YSlGOacUsAnIpo2RGvl7.jpg",
+    image: "/velcoity zanzibar images/2 days1nightb.webp",
     description:
       "Comprehensive Zanzibar adventure featuring Safari Blue full-day trip, dolphin encounters, cultural tours, and relaxation. Perfect balance of activities and beach time.",
     highlights: [
@@ -183,10 +185,10 @@ const packages = [
   {
     id: "zanzibar-7-days",
     title: "Zanzibar 7 Days 6 Nights Package",
-    price: "$1,298",
+    price: "$1,303",
     priceNote: "Per Person",
     duration: "7 Days / 6 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/4-DY5HqYR6uOcnDpyE0cfBG2gUwBTPIU.jpg",
+    image: "/velcoity zanzibar images/cultural tours.webp",
     description:
       "Ultimate Zanzibar vacation with everything included. Safari Blue, dolphins, Jozani Forest, The Rock Restaurant, cultural tours, plus free beach relaxation days.",
     highlights: [
@@ -199,10 +201,10 @@ const packages = [
   {
     id: "zanzibar-8-days",
     title: "Zanzibar 8 Days 7 Nights Package",
-    price: "$1,340",
+    price: "$1,350",
     priceNote: "Per Person",
     duration: "8 Days / 7 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/7-6eePncVQ8Op8dAB1gTA69IbyRlXwOx.jpg",
+    image: "/velcoity zanzibar images/Jozani-Forest-Spice-Farm-Stone-Town-2-845x684.webp",
     description:
       "Extended Zanzibar escape with full-day Safari Blue, Jozani Forest tour, Stone Town, Prison Island, Spice Farm, Mnemba dolphin encounters, plus beach relaxation days.",
     highlights: [
@@ -215,10 +217,10 @@ const packages = [
   {
     id: "zanzibar-9-days",
     title: "Zanzibar 9 Days 8 Nights Package",
-    price: "$1,430",
+    price: "$1,440",
     priceNote: "Per Person",
     duration: "9 Days / 8 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/5-hguPTgqUvdnvQXLPvVHOBq7ruQNM8U.jpg",
+    image: "/velcoity zanzibar images/Mnemba-Snorkeling-2-845x684.webp",
     description:
       "Comprehensive Zanzibar experience featuring Safari Blue, Mangrove Bay Kayaking, Stone Town, Prison Island, Spice Farm, Jozani Forest, Mnemba dolphins with ample beach time.",
     highlights: [
@@ -231,10 +233,10 @@ const packages = [
   {
     id: "zanzibar-10-days",
     title: "Zanzibar 10 Days 9 Nights Package",
-    price: "$1,590",
+    price: "$1,600",
     priceNote: "Per Person",
     duration: "10 Days / 9 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6-Z4TldhxGWRDyxKK89AKFzO1b4FyrP5.jpg",
+    image: "/velcoity zanzibar images/Sunset-Dhow-Cruise-1-845x684.webp",
     description:
       "Ultimate 10-day Zanzibar vacation with Safari Blue, Mangrove Kayaking, Nakupenda Sandbank, Prison Island, Jozani Forest, Mnemba dolphins, and multiple free beach days.",
     highlights: [
@@ -247,10 +249,10 @@ const packages = [
   {
     id: "tanzania-safari-5-days",
     title: "5 Days Tanzania Safari Package",
-    price: "$1,770",
+    price: "$1,750",
     priceNote: "Per Person",
     duration: "5 Days / 4 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-2164403934-612x612-HdABUcJJ5XjxbXARXyQB7coV71ddDx.jpg",
+    image: "/velcoity zanzibar images/TARANGIRE.jpg",
     description:
       "Immerse yourself in Tanzania's incredible wildlife on this unforgettable 5-day safari. Discover vast elephant herds of Tarangire, diverse ecosystems of Lake Manyara, and breathtaking Ngorongoro Crater.",
     highlights: [
@@ -263,10 +265,10 @@ const packages = [
   {
     id: "tanzania-safari-7-days",
     title: "7 Days Tanzania Safari Package",
-    price: "$2,480",
+    price: "$2,500",
     priceNote: "Per Person",
     duration: "7 Days / 6 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-2140549925-612x612-xqVFbqqrcJxrD746BZh8NSB62q3K61.jpg",
+    image: "/velcoity zanzibar images/MANYARA.jpg",
     description:
       "Thrilling 7-day Tanzania Safari through Africa's most renowned national parks. Experience the iconic Serengeti, Tarangire, Lake Manyara, and stunning Ngorongoro Crater with breathtaking wildlife encounters.",
     highlights: [
@@ -279,10 +281,10 @@ const packages = [
   {
     id: "tanzania-safari-8-days",
     title: "8 Days Tanzania Safari Package",
-    price: "$2,600",
+    price: "$2,620",
     priceNote: "Per Person",
     duration: "8 Days / 7 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-1136053333-612x612-qGo4tXLLhliU6LP9YpvviF7vAU9Om4.jpg",
+    image: "/velcoity zanzibar images/hadzabe.jpg",
     description:
       "Book directly with locals for authentic 8-day Tanzania safari. Journey through Tarangire, Ngorongoro Crater, legendary Serengeti, plus unique cultural immersion with the Hadzabe tribe at Lake Eyasi.",
     highlights: [
@@ -295,10 +297,10 @@ const packages = [
   {
     id: "tanzania-safari-10-days",
     title: "10 Days Tanzania Safari Package",
-    price: "$3,720",
+    price: "$3,750",
     priceNote: "Per Person",
     duration: "10 Days / 9 Nights",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/istockphoto-93469821-612x612-QhIAeWpzjALB7ZnlEHegynJmpCGhfS.jpg",
+    image: "/velcoity zanzibar images/maasai.jpg",
     description:
       "Unforgettable 10-day safari across Tanzania's breathtaking northern parks. From Tarangire and Lake Manyara to expansive Serengeti and majestic Ngorongoro Crater with Wildebeest Migration viewing.",
     highlights: [
@@ -318,7 +320,7 @@ export default function ItinerariesPage() {
       {/* Hero Section */}
       <section
         className="relative h-[40vh] sm:h-[50vh] flex items-center justify-center bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url(/images/safari-sunset.jpg)" }}
+        style={{ backgroundImage: "url(/velcoity zanzibar images/The great migration.jpg)" }}
       >
         <div className="absolute inset-0 bg-black/50"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
@@ -335,7 +337,7 @@ export default function ItinerariesPage() {
       <section className="py-12 sm:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">Choose Your Adventure</h2>
+            <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">Choose Your Adventure</h2>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
               All-inclusive packages designed for unforgettable East African experiences
             </p>
@@ -343,19 +345,19 @@ export default function ItinerariesPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {packages.map((pkg) => (
-              <Card key={pkg.id} className="overflow-hidden hover:shadow-xl transition-shadow">
+              <Card key={pkg.id} className="overflow-hidden hover:shadow-xl transition-shadow group">
                 <div className="relative h-64 w-full">
                   <Image
                     src={pkg.image || "/placeholder.svg"}
                     alt={pkg.title}
                     fill
-                    className="object-cover"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                 </div>
                 <CardContent className="p-6">
                   <div className="flex items-center gap-2 mb-3">
-                    <div className="flex text-golden">
+                    <div className="flex text-velocity-orange">
                       {[...Array(4)].map((_, i) => (
                         <Star key={i} className="w-4 h-4 fill-current" />
                       ))}
@@ -363,7 +365,7 @@ export default function ItinerariesPage() {
                     <span className="text-sm text-gray-600">(4.0)</span>
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl font-display font-bold text-blue-season mb-3">{pkg.title}</h3>
+                  <h3 className="text-xl sm:text-2xl font-display font-bold text-velocity-navy mb-3">{pkg.title}</h3>
 
                   <div className="flex items-center gap-4 mb-4 text-gray-600">
                     <div className="flex items-center gap-1">
@@ -377,18 +379,18 @@ export default function ItinerariesPage() {
                   </div>
 
                   <div className="mb-4">
-                    <p className="text-2xl font-bold text-golden mb-1">{pkg.price}</p>
+                    <p className="text-2xl font-bold text-velocity-orange mb-1">{pkg.price}</p>
                     <p className="text-sm text-gray-500">{pkg.priceNote}</p>
                   </div>
 
                   <p className="text-gray-600 mb-4 text-sm leading-relaxed">{pkg.description}</p>
 
                   <div className="border-t pt-4 mb-4">
-                    <p className="text-sm font-semibold text-blue-season mb-2">Package Highlights:</p>
+                    <p className="text-sm font-semibold text-velocity-navy mb-2">Package Highlights:</p>
                     <ul className="space-y-1">
                       {pkg.highlights.map((highlight, idx) => (
                         <li key={idx} className="text-sm text-gray-600 flex items-start gap-2">
-                          <span className="text-golden mt-1">✓</span>
+                          <span className="text-velocity-orange mt-1">✓</span>
                           <span>{highlight}</span>
                         </li>
                       ))}
@@ -397,14 +399,14 @@ export default function ItinerariesPage() {
 
                   <div className="space-y-2">
                     <Link href={`/itineraries/${pkg.id}`}>
-                      <Button className="w-full bg-blue-season hover:bg-blue-season/90 text-white">
+                      <Button className="w-full bg-velocity-navy hover:bg-velocity-navy/90 text-white">
                         View Full Itinerary
                       </Button>
                     </Link>
                     <BookingModal 
                       tourName={pkg.title} 
                       trigger={
-                        <Button className="w-full bg-golden hover:bg-golden/90 text-white">BOOK THIS TRIP</Button>
+                        <Button className="w-full bg-velocity-orange hover:bg-velocity-orange/90 text-white">BOOK THIS TRIP</Button>
                       }
                     />
                   </div>
@@ -416,7 +418,7 @@ export default function ItinerariesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">Need a Custom Package?</h2>
           <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
@@ -424,13 +426,14 @@ export default function ItinerariesPage() {
             preferences, budget, and schedule.
           </p>
           <Link href="/contact">
-            <Button size="lg" className="bg-golden hover:bg-golden/90 text-white font-semibold px-8 py-4">
+            <Button size="lg" className="bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold px-8 py-4">
               Contact Us for Custom Package
             </Button>
           </Link>
         </div>
       </section>
 
+      <OceanSeparator />
       <Footer />
       <WhatsAppFloat />
     </div>

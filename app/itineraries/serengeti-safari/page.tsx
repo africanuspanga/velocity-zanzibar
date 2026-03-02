@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Serengeti 2 Days 1 Night Safari Package - $1,676 | ZANZIONE TOURS",
+  title: "Serengeti 2 Days 1 Night Safari Package - $1,676 | Velocity Zanzibar Tours & Safaris",
   description:
     "Fly-in safari to Serengeti National Park from Zanzibar. 2 days of game drives, Big Five viewing, accommodation included. Experience the Great Migration and Tanzania's premier wildlife destination.",
   alternates: {
@@ -35,7 +35,7 @@ export default function SerengetiSafariPage() {
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="flex text-golden">
+            <div className="flex text-velocity-orange">
               {[...Array(4)].map((_, i) => (
                 <Star key={i} className="w-6 h-6 fill-current" />
               ))}
@@ -64,7 +64,7 @@ export default function SerengetiSafariPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
-              <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">Package Overview</h2>
+              <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">Package Overview</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
                 Experience the magic of Serengeti National Park with our exclusive fly-in safari package. This 2-day
                 adventure takes you from the pristine beaches of Zanzibar to the vast savannah plains of Tanzania's most
@@ -76,31 +76,31 @@ export default function SerengetiSafariPage() {
                 accommodation, meals, and expert guided safaris.
               </p>
 
-              <div className="bg-golden/10 border-l-4 border-golden p-6 mb-8">
-                <h3 className="text-xl font-semibold text-blue-season mb-3">Package Highlights</h3>
+              <div className="bg-velocity-orange/10 border-l-4 border-velocity-orange p-6 mb-8">
+                <h3 className="text-xl font-semibold text-velocity-navy mb-3">Package Highlights</h3>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Round-trip flights from Zanzibar to Serengeti</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Full-day game drives with experienced guides</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Accommodation in Serengeti National Park</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>All meals included (lunch, dinner, breakfast)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Possible sightings of the Big Five</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-golden mt-1">✓</span>
+                    <span className="text-velocity-orange mt-1">✓</span>
                     <span>Park entrance fees included</span>
                   </li>
                 </ul>
@@ -111,29 +111,29 @@ export default function SerengetiSafariPage() {
               <Card className="sticky top-24">
                 <CardContent className="p-6">
                   <div className="text-center mb-6">
-                    <p className="text-3xl font-bold text-golden mb-2">$1,676</p>
+                    <p className="text-3xl font-bold text-velocity-orange mb-2">$1,676</p>
                     <p className="text-gray-600">Per Adult</p>
                   </div>
 
                   <div className="space-y-4 mb-6">
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Clock className="w-5 h-5 text-blue-season" />
+                      <Clock className="w-5 h-5 text-velocity-navy" />
                       <span>2 Days / 1 Night</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Plane className="w-5 h-5 text-blue-season" />
+                      <Plane className="w-5 h-5 text-velocity-navy" />
                       <span>Flights Included</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Hotel className="w-5 h-5 text-blue-season" />
+                      <Hotel className="w-5 h-5 text-velocity-navy" />
                       <span>Accommodation Included</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Utensils className="w-5 h-5 text-blue-season" />
+                      <Utensils className="w-5 h-5 text-velocity-navy" />
                       <span>All Meals Included</span>
                     </div>
                     <div className="flex items-center gap-3 text-gray-600">
-                      <Camera className="w-5 h-5 text-blue-season" />
+                      <Camera className="w-5 h-5 text-velocity-navy" />
                       <span>Game Drives</span>
                     </div>
                   </div>
@@ -141,7 +141,7 @@ export default function SerengetiSafariPage() {
                   <BookingModal 
                     tourName="Serengeti 2 Days 1 Night Safari" 
                     trigger={
-                      <Button className="w-full bg-golden hover:bg-golden/90 text-white font-semibold py-6 text-lg">
+                      <Button className="w-full bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold py-6 text-lg">
                         BOOK THIS TRIP
                       </Button>
                     }
@@ -156,23 +156,23 @@ export default function SerengetiSafariPage() {
       {/* Itinerary Section */}
       <section className="py-12 sm:py-16 bg-gray-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-8 text-center">
             Day-by-Day Itinerary
           </h2>
 
           <div className="space-y-8">
             {/* Day 1 */}
             <Card className="overflow-hidden">
-              <div className="bg-blue-season text-white p-4 sm:p-6">
+              <div className="bg-velocity-navy text-white p-4 sm:p-6">
                 <h3 className="text-2xl font-display font-bold flex items-center gap-3">
-                  <span className="w-10 h-10 bg-golden rounded-full flex items-center justify-center text-lg">1</span>
+                  <span className="w-10 h-10 bg-velocity-orange rounded-full flex items-center justify-center text-lg">1</span>
                   Day 1: Serengeti Safari Begins
                 </h3>
               </div>
               <CardContent className="p-6">
                 <div className="space-y-4">
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Early Morning - Departure</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Early Morning - Departure</h4>
                     <p className="text-gray-600">
                       Early morning pick-up from your hotel in Zanzibar and transfer to Zanzibar Airport for a domestic
                       flight to Serengeti (Seronera Airstrip). Enjoy aerial views of Tanzania's stunning landscapes
@@ -180,28 +180,28 @@ export default function SerengetiSafariPage() {
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Mid-Morning - Arrival & Game Drive</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Mid-Morning - Arrival & Game Drive</h4>
                     <p className="text-gray-600">
                       Upon arrival at Seronera Airstrip, meet your experienced safari guide and embark on your first
                       thrilling game drive. The Serengeti is home to the Big Five and countless other species.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Lunch</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Lunch</h4>
                     <p className="text-gray-600">
                       Enjoy a delicious picnic lunch amidst the wildlife, surrounded by the breathtaking scenery of the
                       Serengeti plains.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Afternoon - Continued Safari</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Afternoon - Continued Safari</h4>
                     <p className="text-gray-600">
                       Continue your game drive through different regions of the park, searching for lions, leopards,
                       elephants, buffalo, and more. Your guide will share insights about animal behavior and ecology.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Evening - Check-in</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Evening - Check-in</h4>
                     <p className="text-gray-600">
                       Late afternoon arrival at your accommodation within or near the park. Enjoy dinner and relax after
                       an exciting day. Overnight stay in Serengeti.
@@ -213,37 +213,37 @@ export default function SerengetiSafariPage() {
 
             {/* Day 2 */}
             <Card className="overflow-hidden">
-              <div className="bg-blue-season text-white p-4 sm:p-6">
+              <div className="bg-velocity-navy text-white p-4 sm:p-6">
                 <h3 className="text-2xl font-display font-bold flex items-center gap-3">
-                  <span className="w-10 h-10 bg-golden rounded-full flex items-center justify-center text-lg">2</span>
+                  <span className="w-10 h-10 bg-velocity-orange rounded-full flex items-center justify-center text-lg">2</span>
                   Day 2: Final Safari & Return to Zanzibar
                 </h3>
               </div>
               <CardContent className="p-6">
                 <div className="space-y-4">
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Early Morning - Sunrise Game Drive</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Early Morning - Sunrise Game Drive</h4>
                     <p className="text-gray-600">
                       After an early breakfast, set out for a final morning game drive across the vast savannah plains.
                       Early morning is prime time for wildlife viewing as animals are most active.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Mid-Morning - Last Sightings</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Mid-Morning - Last Sightings</h4>
                     <p className="text-gray-600">
                       Capture final photos and soak in the magnificent landscape one last time. Your guide will ensure
                       you get the most out of your remaining time in the park.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Transfer to Airstrip</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Transfer to Airstrip</h4>
                     <p className="text-gray-600">
                       After the game drive, you will be transferred back to the Seronera airstrip for your return flight
                       to Zanzibar.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-season mb-2">Afternoon - Return to Zanzibar</h4>
+                    <h4 className="font-semibold text-velocity-navy mb-2">Afternoon - Return to Zanzibar</h4>
                     <p className="text-gray-600">
                       Upon arrival at Zanzibar Airport, you will be transferred back to your hotel with incredible
                       memories and photos from your Serengeti adventure.
@@ -257,12 +257,12 @@ export default function SerengetiSafariPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">
             Ready to Explore the Serengeti?
           </h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Don't miss this opportunity to witness one of the world's greatest wildlife spectacles. Book your Serengeti
             safari today.
           </p>
@@ -270,7 +270,7 @@ export default function SerengetiSafariPage() {
             <BookingModal 
               tourName="Serengeti 2 Days 1 Night Safari" 
               trigger={
-                <Button size="lg" className="bg-golden hover:bg-golden/90 text-white font-semibold px-8 py-6 text-lg">
+                <Button size="lg" className="bg-velocity-orange hover:bg-velocity-orange/90 text-white font-semibold px-8 py-6 text-lg">
                   BOOK THIS TRIP
                 </Button>
               }
@@ -279,7 +279,7 @@ export default function SerengetiSafariPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-blue-season font-semibold px-8 py-6 text-lg bg-transparent"
+                className="border-white text-white hover:bg-white hover:text-velocity-navy font-semibold px-8 py-6 text-lg bg-transparent"
               >
                 View All Packages
               </Button>

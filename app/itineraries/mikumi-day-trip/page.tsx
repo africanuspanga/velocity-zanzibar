@@ -10,13 +10,13 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Mikumi Day Trip Safari from Zanzibar - $430 | ZANZIONE TOURS",
+  title: "Mikumi Day Trip Safari from Zanzibar - $430 | Velocity Zanzibar Tours & Safaris",
   description:
     "Experience incredible wildlife in Mikumi National Park on this day trip from Zanzibar. Round-trip flights included. Spot lions, elephants, giraffes, zebras, and more in Tanzania's accessible park.",
 }
 
 export default function MikumiDayTripPage() {
-  const whatsappNumber = "255628734126"
+  const whatsappNumber = "255682025257"
   const message = encodeURIComponent(
     "Hello! I'm interested in booking the Mikumi Day Trip Safari from Zanzibar ($430 per person). Can you provide more details?"
   )
@@ -29,7 +29,7 @@ export default function MikumiDayTripPage() {
       {/* Hero Section */}
       <section className="relative h-[50vh] sm:h-[60vh] flex items-center justify-center">
         <Image
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mikumi-bxYBdPwmmPNbzzdU2RvasPGdoZnptH.jpg"
+          src="/velcoity zanzibar images/Mikumi.jpg"
           alt="Mikumi National Park Safari"
           fill
           className="object-cover"
@@ -62,7 +62,7 @@ export default function MikumiDayTripPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="flex text-golden">
+              <div className="flex text-velocity-orange">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-5 h-5 fill-current" />
                 ))}
@@ -70,7 +70,7 @@ export default function MikumiDayTripPage() {
               <span className="text-gray-600">5 Stars Rated</span>
             </div>
             <div className="text-center sm:text-right">
-              <p className="text-3xl sm:text-4xl font-bold text-golden">$430</p>
+              <p className="text-3xl sm:text-4xl font-bold text-velocity-orange">$430</p>
               <p className="text-gray-600">Per Person (Sharing Vehicle)</p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function MikumiDayTripPage() {
             <div className="lg:col-span-2 space-y-8">
               {/* Overview */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">Overview</h2>
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">Overview</h2>
                 <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
                   <p>
                     Escape to the heart of wild Africa with our Mikumi Park Safari day trip from Zanzibar, a thrilling
@@ -103,13 +103,13 @@ export default function MikumiDayTripPage() {
 
               {/* Itinerary */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-6">
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-6">
                   Day Trip Itinerary
                 </h2>
                 <div className="space-y-6">
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Early Morning Departure (5:00 AM)</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Early Morning Departure (5:00 AM)</h3>
                       <p className="text-gray-600 leading-relaxed">
                         Your day begins with an early morning flight from Zanzibar to Mikumi National Park, ensuring you
                         make the most of your day. Our driver will pick up from your Hotel in Zanzibar to Zanzibar
@@ -118,9 +118,9 @@ export default function MikumiDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Arrival at Zanzibar Airport (6:00 AM)
                       </h3>
                       <p className="text-gray-600 leading-relaxed">
@@ -129,9 +129,9 @@ export default function MikumiDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">
                         Arrival at Mikumi National Park (7:20 AM)
                       </h3>
                       <p className="text-gray-600 leading-relaxed">
@@ -143,9 +143,9 @@ export default function MikumiDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Lunch Amidst Nature</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Lunch Amidst Nature</h3>
                       <p className="text-gray-600 leading-relaxed">
                         Enjoy your delicious lunch served amidst the beauty of the park, allowing you to relax and
                         refuel before continuing your Safari adventure.
@@ -153,9 +153,9 @@ export default function MikumiDayTripPage() {
                     </CardContent>
                   </Card>
 
-                  <Card className="overflow-hidden border-l-4 border-l-golden">
+                  <Card className="overflow-hidden border-l-4 border-l-velocity-orange">
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-blue-season mb-2">Return to Zanzibar</h3>
+                      <h3 className="text-xl font-bold text-velocity-navy mb-2">Return to Zanzibar</h3>
                       <p className="text-gray-600 leading-relaxed">
                         After a day filled with exploration and wildlife encounters, you'll catch an evening flight back
                         to Zanzibar, bringing your Mikumi Day Trip to a satisfying conclusion. Mikumi's landscapes are
@@ -169,7 +169,7 @@ export default function MikumiDayTripPage() {
 
               {/* About Mikumi */}
               <div>
-                <h2 className="text-3xl sm:text-4xl font-display font-bold text-blue-season mb-4">
+                <h2 className="text-3xl sm:text-4xl font-display font-bold text-velocity-navy mb-4">
                   About Mikumi National Park
                 </h2>
                 <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
@@ -193,17 +193,17 @@ export default function MikumiDayTripPage() {
             <div className="lg:col-span-1">
               <div className="sticky top-4 space-y-6">
                 {/* Pricing Card */}
-                <Card className="border-2 border-golden">
+                <Card className="border-2 border-velocity-orange">
                   <CardContent className="p-6">
-                    <h3 className="text-2xl font-bold text-blue-season mb-4">Tour Prices</h3>
+                    <h3 className="text-2xl font-bold text-velocity-navy mb-4">Tour Prices</h3>
                     <div className="space-y-3 mb-6">
                       <div className="flex justify-between items-center pb-3 border-b">
                         <span className="text-gray-600">Sharing Vehicle</span>
-                        <span className="text-2xl font-bold text-golden">$430</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$430</span>
                       </div>
                       <div className="flex justify-between items-center">
                         <span className="text-gray-600">Private Vehicle</span>
-                        <span className="text-2xl font-bold text-golden">$680</span>
+                        <span className="text-2xl font-bold text-velocity-orange">$680</span>
                       </div>
                     </div>
                     <p className="text-sm text-gray-500 mb-6">Price per person</p>
@@ -217,7 +217,7 @@ export default function MikumiDayTripPage() {
                 {/* Inclusions */}
                 <Card>
                   <CardContent className="p-6">
-                    <h3 className="text-xl font-bold text-blue-season mb-4">Price Includes</h3>
+                    <h3 className="text-xl font-bold text-velocity-navy mb-4">Price Includes</h3>
                     <ul className="space-y-3">
                       {[
                         "Roundtrip flight from Zanzibar to Mikumi",
@@ -244,10 +244,10 @@ export default function MikumiDayTripPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-12 sm:py-20 bg-blue-season text-white">
+      <section className="py-12 sm:py-20 bg-velocity-navy text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mb-6">Ready for Your Safari?</h2>
-          <p className="text-lg sm:text-xl text-blue-100 mb-8 leading-relaxed">
+          <p className="text-lg sm:text-xl text-white/80 mb-8 leading-relaxed">
             Book your Mikumi day trip today and experience Tanzania's incredible wildlife in comfort and style.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -259,7 +259,7 @@ export default function MikumiDayTripPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-white text-blue-season hover:bg-gray-100 font-semibold px-8 py-4"
+                className="bg-white text-velocity-navy hover:bg-gray-100 font-semibold px-8 py-4"
               >
                 <ArrowLeft className="w-5 h-5 mr-2" />
                 View All Packages

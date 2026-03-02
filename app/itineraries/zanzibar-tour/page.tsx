@@ -9,7 +9,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Zanzibar 5-Day Tour Package - $390 Per Person | ZANZIONE TOURS",
+  title: "Zanzibar 5-Day Tour Package - $390 Per Person | Velocity Zanzibar Tours & Safaris",
   description:
     "Complete 5-day Zanzibar experience including Safari Blue, Jozani Forest, Stone Town, Prison Island, spice farms, and The Rock Restaurant. All-inclusive beach and culture tour package.",
   alternates: {
@@ -28,7 +28,7 @@ export default function ZanzibarTourPage() {
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <div className="flex text-golden">
+            <div className="flex text-velocity-orange">
               {[...Array(4)].map((_, i) => (
                 <Star key={i} className="w-6 h-6 fill-current" />
               ))}
@@ -43,7 +43,7 @@ export default function ZanzibarTourPage() {
               <Clock className="w-5 h-5" />
               <span>5 Days</span>
             </div>
-            <div className="text-2xl font-bold text-golden">$390 Per Person</div>
+            <div className="text-2xl font-bold text-velocity-orange">$390 Per Person</div>
           </div>
         </div>
       </section>
@@ -65,7 +65,7 @@ export default function ZanzibarTourPage() {
             <h3 className="text-2xl md:text-3xl font-display font-bold text-forest-dark mb-6">Day-by-Day Itinerary</h3>
 
             {/* Day 1 */}
-            <div className="border-l-4 border-golden pl-6">
+            <div className="border-l-4 border-velocity-orange pl-6">
               <h4 className="text-xl font-bold text-forest-dark mb-2">Day 1: Safari Blue Trip</h4>
               <p className="text-gray-700 mb-4">
                 Embark on a full-day boat adventure exploring the beautiful Menai Bay Conservation Area. Swim in
@@ -76,7 +76,7 @@ export default function ZanzibarTourPage() {
             </div>
 
             {/* Day 2 */}
-            <div className="border-l-4 border-golden pl-6">
+            <div className="border-l-4 border-velocity-orange pl-6">
               <h4 className="text-xl font-bold text-forest-dark mb-2">Day 2: Jozani Forest Walking Tour</h4>
               <p className="text-gray-700 mb-4">
                 Explore the indigenous Jozani Chwaka Bay National Park, home to the rare Red Colobus monkeys found only
@@ -89,7 +89,7 @@ export default function ZanzibarTourPage() {
             </div>
 
             {/* Day 3 */}
-            <div className="border-l-4 border-golden pl-6">
+            <div className="border-l-4 border-velocity-orange pl-6">
               <h4 className="text-xl font-bold text-forest-dark mb-2">Day 3: Stone Town Walking Tour</h4>
               <p className="text-gray-700 mb-4">
                 Discover the UNESCO World Heritage Site of Stone Town with its narrow winding streets, historic
@@ -102,7 +102,7 @@ export default function ZanzibarTourPage() {
             </div>
 
             {/* Day 4 */}
-            <div className="border-l-4 border-golden pl-6">
+            <div className="border-l-4 border-velocity-orange pl-6">
               <h4 className="text-xl font-bold text-forest-dark mb-2">Day 4: Prison Island Tour</h4>
               <p className="text-gray-700 mb-4">
                 Take a short boat ride to Changuu Island (Prison Island) to meet the giant Aldabra tortoises, some over
@@ -115,7 +115,7 @@ export default function ZanzibarTourPage() {
             </div>
 
             {/* Day 5 */}
-            <div className="border-l-4 border-golden pl-6">
+            <div className="border-l-4 border-velocity-orange pl-6">
               <h4 className="text-xl font-bold text-forest-dark mb-2">Day 5: Spice Farm Tour + The Rock Restaurant</h4>
               <p className="text-gray-700 mb-4">
                 Experience Zanzibar as the "Spice Island" with a guided tour of aromatic spice plantations. See, smell,
@@ -133,35 +133,35 @@ export default function ZanzibarTourPage() {
             <h3 className="text-2xl font-display font-bold text-forest-dark mb-6">What's Included</h3>
             <ul className="grid md:grid-cols-2 gap-4 text-gray-700">
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Professional English-speaking guide</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>All entrance fees and park fees</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Transportation throughout the tour</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Lunch at The Rock Restaurant</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>BBQ seafood lunch on Safari Blue</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Snorkeling equipment</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Bottled water and refreshments</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-golden mt-1">✓</span>
+                <span className="text-velocity-orange mt-1">✓</span>
                 <span>Hotel pickup and drop-off</span>
               </li>
             </ul>
@@ -172,7 +172,7 @@ export default function ZanzibarTourPage() {
             <BookingModal 
               tourName="Zanzibar 5-Day Tour Package" 
               trigger={
-                <Button size="lg" className="bg-golden hover:bg-golden/90 text-white text-lg px-12 py-6">
+                <Button size="lg" className="bg-velocity-orange hover:bg-velocity-orange/90 text-white text-lg px-12 py-6">
                   BOOK THIS TRIP
                 </Button>
               }
