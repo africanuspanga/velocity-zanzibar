@@ -36,8 +36,8 @@ const transferRoutes: TransferRoute[] = [
   { from: "Airport / Ferry", to: "Bwejuu", price: 35, image: "/images/vehicles/alphard-gold.jpg" },
   { from: "Airport / Ferry", to: "Michamvi", price: 35, image: "/images/vehicles/alphard-white.png" },
   { from: "Airport / Ferry", to: "Paje", price: 35, image: "/images/vehicles/alphard-black.jpg" },
-  { from: "Airport / Ferry", to: "Jambiani", price: 35, image: "/images/vehicles/alphard-white-rear.jpg" },
-  { from: "Airport / Ferry", to: "Makunduchi", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Airport / Ferry", to: "Jambiani", price: 40, image: "/images/vehicles/alphard-white-rear.jpg" },
+  { from: "Airport / Ferry", to: "Makunduchi", price: 40, image: "/images/vehicles/coaster-28seat.jpeg" },
   { from: "Airport / Ferry", to: "Kizimkazi", price: 40, image: "/images/vehicles/alphard-black-2.jpg" },
   { from: "Airport / Ferry", to: "Pongwe", price: 30, image: "/images/vehicles/alphard-white-van.jpg" },
   {
@@ -55,7 +55,16 @@ const transferRoutes: TransferRoute[] = [
   { from: "Jambiani", to: "Kiwengwa / P'Mchangani", price: 40, image: "/images/vehicles/alphard-gold.jpg" },
   { from: "Jambiani", to: "Nungwi / Kendwa", price: 45, image: "/images/vehicles/alphard-white.png" },
   { from: "Jambiani", to: "Matemwe", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Airport / Ferry", to: "Fumba", price: 50, image: "/images/vehicles/hiace-van.jpeg" },
+  // From Nungwi/Kendwa/Matemwe to South/East
+  { from: "Nungwi / Kendwa", to: "Jambiani", price: 60, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Nungwi / Kendwa", to: "Kizimkazi", price: 60, image: "/images/vehicles/alphard-white.png" },
+  { from: "Nungwi / Kendwa", to: "Makunduchi", price: 60, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Nungwi / Kendwa", to: "Michamvi", price: 60, image: "/images/vehicles/alphard-white-rear.jpg" },
+  { from: "Matemwe", to: "Jambiani", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Matemwe", to: "Kizimkazi", price: 60, image: "/images/vehicles/hiace-van.jpeg" },
+  { from: "Matemwe", to: "Makunduchi", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Matemwe", to: "Paje", price: 60, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/images/vehicles/hiace-van.jpeg" },
 ]
 
 export default function TransfersPage() {

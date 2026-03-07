@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 }
 
 export default function SalaamCavePage() {
-  const whatsappNumber = "255710885320"
+  const whatsappNumber = "255682025257"
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi, I'm interested in booking the Salaam Cave tour. Can you provide more details?`
 
   return (
@@ -29,7 +29,7 @@ export default function SalaamCavePage() {
       <section className="relative h-[500px] bg-gradient-to-r from-teal-600 to-cyan-500">
         <div className="absolute inset-0">
           <Image
-            src="/images/salam-20cave.jpeg"
+            src="/salaam cave.jpeg"
             alt="Salaam Cave - Sea Turtle Sanctuary"
             fill
             className="object-cover opacity-40"

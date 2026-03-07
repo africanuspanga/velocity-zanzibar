@@ -35,7 +35,10 @@ export default function Footer() {
                 <div className="w-8 h-8 bg-velocity-orange rounded-full flex items-center justify-center flex-shrink-0">
                   <Phone className="w-4 h-4 text-white" />
                 </div>
-                <span className="text-gray-300 text-sm">+255 682 025 257</span>
+                <div className="flex flex-col">
+                  <span className="text-gray-300 text-sm">+255 777 949 919</span>
+                  <span className="text-gray-300 text-sm">+255 682 025 257</span>
+                </div>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 bg-velocity-orange rounded-full flex items-center justify-center flex-shrink-0">

@@ -32,7 +32,11 @@ export default function Navigation() {
       >
         <div className="max-w-7xl mx-auto flex justify-between items-center text-xs sm:text-sm">
           <div className="flex items-center gap-4 sm:gap-8">
-            <a href="tel:+255682025257" className="flex items-center gap-1.5 hover:opacity-80 transition-opacity font-semibold">
+            <a href="tel:+255777949919" className="flex items-center gap-1.5 hover:opacity-80 transition-opacity font-semibold">
+              <Phone className="w-3.5 h-3.5" />
+              <span>+255 777 949 919</span>
+            </a>
+            <a href="tel:+255682025257" className="hidden sm:flex items-center gap-1.5 hover:opacity-80 transition-opacity font-semibold">
               <Phone className="w-3.5 h-3.5" />
               <span>+255 682 025 257</span>
             </a>

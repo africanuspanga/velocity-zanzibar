@@ -50,7 +50,7 @@ const zanzibarTours = [
   {
     id: 3,
     title: "Prison Island Boat Trip",
-    image: "/velcoity zanzibar images/Prison Island.webp",
+    image: "/new prison island.jpeg",
     duration: "Half Day",
     groupSize: "2-15 people",
     price: "$55",
@@ -68,7 +68,7 @@ const zanzibarTours = [
   {
     id: 4,
     title: "Nakupenda Sandbank Tour",
-    image: "/velcoity zanzibar images/Prison-Island-Nakupenda-Sandbank-6-845x684.webp",
+    image: "/new nakupenda.jpeg",
     duration: "Half Day",
     groupSize: "4-20 people",
     price: "$75",
@@ -122,7 +122,7 @@ const zanzibarTours = [
   {
     id: 7,
     title: "Salaam Cave",
-    image: "/velcoity zanzibar images/community .jpg",
+    image: "/salaam cave.jpeg",
     duration: "Half Day",
     groupSize: "2-25 people",
     price: "$40",
@@ -158,7 +158,7 @@ const zanzibarTours = [
   {
     id: 9,
     title: "Mtende Beach",
-    image: "/velcoity zanzibar images/beaches.jpg",
+    image: "/new mtende.jpeg",
     duration: "Half Day",
     groupSize: "2-25 people",
     price: "$20",
@@ -194,7 +194,7 @@ const zanzibarTours = [
   {
     id: 11,
     title: "The Rock Restaurant",
-    image: "/images/tours/the-rock-restaurant.jpg",
+    image: "/new rock image.jpeg",
     duration: "Half Day",
     groupSize: "2-8 people",
     price: "$50",

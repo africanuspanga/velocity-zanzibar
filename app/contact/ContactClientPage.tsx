@@ -57,7 +57,7 @@ export default function ContactClientPage() {
                   <div>
                     <h3 className="text-lg font-display font-semibold text-velocity-navy mb-1">Phone & WhatsApp</h3>
                     <p className="text-gray-600">WhatsApp: +255 682 025 257</p>
-                    <p className="text-gray-600">Call: +255 682 025 257</p>
+                    <p className="text-gray-600">Call: +255 777 949 919 / +255 682 025 257</p>
                     <p className="text-sm text-gray-500">Available 24/7 for emergencies</p>
                   </div>
                 </div>
@@ -159,7 +159,10 @@ export default function ContactClientPage() {
                 <Phone className="w-12 h-12 mx-auto mb-4 text-velocity-orange" />
                 <h3 className="text-xl font-display font-semibold mb-3">Call Us Now</h3>
                 <p className="text-blue-100 mb-4">Speak directly with our travel experts</p>
-                <Button className="bg-velocity-orange hover:bg-velocity-orange/90 text-white w-full">+255 682 025 257</Button>
+                <div className="flex flex-col gap-2">
+                  <Button className="bg-velocity-orange hover:bg-velocity-orange/90 text-white w-full" onClick={() => window.location.href = "tel:+255777949919"}>+255 777 949 919</Button>
+                  <Button className="bg-velocity-orange hover:bg-velocity-orange/90 text-white w-full" onClick={() => window.location.href = "tel:+255682025257"}>+255 682 025 257</Button>
+                </div>
               </CardContent>
             </Card>
 

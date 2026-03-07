@@ -41,7 +41,7 @@ export default function BookingModal({ tourName, trigger, className }: BookingMo
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     
-    const whatsappNumber = "255710885320"
+    const whatsappNumber = "255682025257"
     const message = `*New Booking Request*
 *Tour:* ${tourName}
 *Name:* ${formData.fullName}

@@ -52,12 +52,12 @@ function useScrollAnimation() {
 
 // ─── Transfer Routes Data ───
 const highlightTransfers = [
-  { from: "Airport / Ferry", to: "Stone Town", price: 15, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Airport / Ferry", to: "Nungwi - Kendwa", price: 35, image: "/images/vehicles/alphard-white-rear.jpg" },
-  { from: "Airport / Ferry", to: "Paje", price: 35, image: "/images/vehicles/alphard-black.jpg" },
-  { from: "Airport / Ferry", to: "Fumba", price: 50, image: "/images/vehicles/hiace-van.jpeg" },
-  { from: "Airport / Ferry", to: "Matemwe", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Airport / Ferry", to: "Jambiani", price: 35, image: "/images/vehicles/alphard-white.png" },
+  { from: "Airport / Ferry", to: "Stone Town", price: 15, image: "/new transfer taxi used on homepage .jpeg" },
+  { from: "Airport / Ferry", to: "Nungwi - Kendwa", price: 35, image: "/new transfer taxi used n homepage 2.jpeg" },
+  { from: "Airport / Ferry", to: "Paje", price: 40, image: "/new transfer taxi used on homepage .jpeg" },
+  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/new transfer taxi used n homepage 2.jpeg" },
+  { from: "Airport / Ferry", to: "Matemwe", price: 40, image: "/new transfer taxi used on homepage .jpeg" },
+  { from: "Airport / Ferry", to: "Jambiani", price: 40, image: "/new transfer taxi used n homepage 2.jpeg" },
 ]
 
 // ─── Translation System ───
@@ -210,15 +210,15 @@ export default function HomePageClient() {
   const tours = [
     { name: "Safari Blue Day Trip", price: 50, img: "/velcoity zanzibar images/safari-blue-1.webp", desc: "Sail on traditional dhows to pristine sandbanks and enjoy the ultimate marine adventure with snorkeling, swimming, and a seafood feast.", link: "/zanzibar" },
     { name: "Stone Town Tour", price: 35, img: "/velcoity zanzibar images/stone tour.jpg", desc: "Explore the UNESCO World Heritage site with its narrow alleys, historic buildings, and vibrant markets. Discover the cultural heart of Zanzibar.", link: "/zanzibar" },
-    { name: "Prison Island Boat Trip", price: 55, img: "/velcoity zanzibar images/Prison Island.webp", desc: "Visit the historic Changuu Island to learn about its fascinating past and meet the famous giant Aldabra tortoises, some over 100 years old.", link: "/zanzibar" },
-    { name: "Nakupenda Island", price: 75, img: "/velcoity zanzibar images/Prison-Island-Nakupenda-Sandbank-6-845x684.webp", desc: "Escape to a pristine white sand paradise in the middle of the ocean. Perfect for relaxation, swimming, and enjoying fresh seafood.", link: "/zanzibar" },
+    { name: "Prison Island Boat Trip", price: 55, img: "/new prison island.jpeg", desc: "Visit the historic Changuu Island to learn about its fascinating past and meet the famous giant Aldabra tortoises, some over 100 years old.", link: "/zanzibar" },
+    { name: "Nakupenda Island", price: 75, img: "/new nakupenda.jpeg", desc: "Escape to a pristine white sand paradise in the middle of the ocean. Perfect for relaxation, swimming, and enjoying fresh seafood.", link: "/zanzibar" },
     { name: "Spice Farm Tour", price: 15, img: "/velcoity zanzibar images/spice tour.jpg", desc: "Discover why Zanzibar is called the 'Spice Island' with visits to working spice plantations where you'll see, smell, and taste exotic spices.", link: "/zanzibar" },
     { name: "Jozani Forest Tour", price: 30, img: "/velcoity zanzibar images/jozani forest.webp", desc: "Explore Zanzibar's indigenous forest and meet the rare Red Colobus monkeys found nowhere else on Earth. A nature lover's paradise.", link: "/zanzibar" },
-    { name: "Salaam Cave", price: 40, img: "/velcoity zanzibar images/community .jpg", desc: "Explore the mysterious underground caves of Zanzibar with stunning rock formations and crystal-clear natural pools hidden beneath the surface.", link: "/zanzibar" },
+    { name: "Salaam Cave", price: 40, img: "/salaam cave.jpeg", desc: "Explore the mysterious underground caves of Zanzibar with stunning rock formations and crystal-clear natural pools hidden beneath the surface.", link: "/zanzibar" },
     { name: "Kizimkazi Dolphins", price: 35, img: "/velcoity zanzibar images/Kizimkazi-Dolphins-2-845x684.webp", desc: "Swim with wild dolphins in their natural habitat at Kizimkazi. An unforgettable wildlife encounter in the warm waters of the Indian Ocean.", link: "/zanzibar" },
-    { name: "Mtende Beach", price: 20, img: "/velcoity zanzibar images/beaches.jpg", desc: "Relax on one of Zanzibar's most serene and untouched beaches. Enjoy crystal-clear waters, soft white sand, and breathtaking coastal views.", link: "/zanzibar" },
+    { name: "Mtende Beach", price: 20, img: "/new mtende.jpeg", desc: "Relax on one of Zanzibar's most serene and untouched beaches. Enjoy crystal-clear waters, soft white sand, and breathtaking coastal views.", link: "/zanzibar" },
     { name: "Maalum Cave", price: 30, img: "/velcoity zanzibar images/salaam cave.jpg", desc: "Discover the enchanting natural swimming pool hidden inside a limestone cave. A magical spot surrounded by lush tropical vegetation.", link: "/zanzibar" },
-    { name: "The Rock Restaurant", price: 50, img: "/images/tours/the-rock-restaurant.jpg", desc: "Visit Zanzibar's iconic restaurant perched on a rock in the ocean. Enjoy fresh seafood and stunning panoramic views of the Indian Ocean.", link: "/zanzibar" },
+    { name: "The Rock Restaurant", price: 50, img: "/new rock image.jpeg", desc: "Visit Zanzibar's iconic restaurant perched on a rock in the ocean. Enjoy fresh seafood and stunning panoramic views of the Indian Ocean.", link: "/zanzibar" },
     { name: "Mnemba Island Tour", price: 50, img: "/velcoity zanzibar images/mnemba.webp", desc: "Discover pristine coral reefs and swim in crystal-clear waters around this protected marine sanctuary. Perfect for snorkeling enthusiasts.", link: "/zanzibar" },
     { name: "Sunset Dhow Cruise", price: 40, img: "/velcoity zanzibar images/sunset 2.jpg", desc: "Sail into the golden hour aboard a traditional dhow and watch the spectacular Zanzibar sunset paint the sky in brilliant colors.", link: "/zanzibar" },
   ]
