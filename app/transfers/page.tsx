@@ -26,45 +26,79 @@ interface TransferRoute {
 }
 
 const transferRoutes: TransferRoute[] = [
-  { from: "Airport / Ferry", to: "Stone Town", price: 15, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Airport / Ferry", to: "Chuini", price: 20, image: "/images/vehicles/alphard-white.png" },
-  { from: "Airport / Ferry", to: "M/Pwani", price: 30, image: "/images/vehicles/alphard-black.jpg" },
-  { from: "Airport / Ferry", to: "Nungwi - Kendwa", price: 35, image: "/images/vehicles/alphard-white-rear.jpg" },
-  { from: "Airport / Ferry", to: "Kiwengwa", price: 30, image: "/images/vehicles/alphard-black-2.jpg" },
-  { from: "Airport / Ferry", to: "P/Mchangani", price: 30, image: "/images/vehicles/alphard-white-van.jpg" },
-  { from: "Airport / Ferry", to: "Matemwe", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Airport / Ferry", to: "Bwejuu", price: 35, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Airport / Ferry", to: "Michamvi", price: 35, image: "/images/vehicles/alphard-white.png" },
-  { from: "Airport / Ferry", to: "Paje", price: 35, image: "/images/vehicles/alphard-black.jpg" },
+  // Airport/Ferry to all destinations - $40
+  { from: "Airport / Ferry", to: "Nungwi / Kendwa", price: 40, image: "/images/vehicles/alphard-white-rear.jpg" },
+  { from: "Airport / Ferry", to: "Matemwe", price: 40, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Airport / Ferry", to: "P/Mchangani", price: 40, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Airport / Ferry", to: "Kiwengwa", price: 40, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Airport / Ferry", to: "Pongwe", price: 40, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Airport / Ferry", to: "Uroa / Marumbi", price: 40, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Airport / Ferry", to: "Paje", price: 40, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Airport / Ferry", to: "Bwejuu", price: 40, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Airport / Ferry", to: "Michamvi", price: 40, image: "/images/vehicles/alphard-white.png" },
   { from: "Airport / Ferry", to: "Jambiani", price: 40, image: "/images/vehicles/alphard-white-rear.jpg" },
   { from: "Airport / Ferry", to: "Makunduchi", price: 40, image: "/images/vehicles/coaster-28seat.jpeg" },
   { from: "Airport / Ferry", to: "Kizimkazi", price: 40, image: "/images/vehicles/alphard-black-2.jpg" },
-  { from: "Airport / Ferry", to: "Pongwe", price: 30, image: "/images/vehicles/alphard-white-van.jpg" },
-  {
-    from: "Airport / Ferry",
-    to: "Uroa / Marumbi / Chwaka",
-    price: 30,
-    image: "/images/vehicles/alphard-gold.jpg",
-  },
+  
+  // Other Airport/Ferry routes
+  { from: "Airport / Ferry", to: "Stone Town", price: 15, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Airport / Ferry", to: "Chuini", price: 20, image: "/images/vehicles/alphard-white.png" },
+  { from: "Airport / Ferry", to: "M/Pwani", price: 30, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Airport / Ferry", to: "Chwaka", price: 30, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/images/vehicles/hiace-van.jpeg" },
+  
+  // South/East to North/East - $50
+  // Jambiani to North/East
+  { from: "Jambiani", to: "Kiwengwa", price: 50, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Jambiani", to: "P/Mchangani", price: 50, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Jambiani", to: "Marumbi", price: 50, image: "/images/vehicles/alphard-white.png" },
+  { from: "Jambiani", to: "Uroa", price: 50, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Jambiani", to: "Pongwe", price: 50, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Jambiani", to: "Matemwe", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Jambiani", to: "Nungwi / Kendwa", price: 50, image: "/images/vehicles/alphard-white.png" },
+  
+  // Bwejuu to North/East
+  { from: "Bwejuu", to: "Kiwengwa", price: 50, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Bwejuu", to: "P/Mchangani", price: 50, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Bwejuu", to: "Marumbi", price: 50, image: "/images/vehicles/alphard-white.png" },
+  { from: "Bwejuu", to: "Uroa", price: 50, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Bwejuu", to: "Pongwe", price: 50, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Bwejuu", to: "Matemwe", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Bwejuu", to: "Nungwi / Kendwa", price: 50, image: "/images/vehicles/alphard-white.png" },
+  
+  // Michamvi to North/East
+  { from: "Michamvi", to: "Kiwengwa", price: 50, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Michamvi", to: "P/Mchangani", price: 50, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Michamvi", to: "Marumbi", price: 50, image: "/images/vehicles/alphard-white.png" },
+  { from: "Michamvi", to: "Uroa", price: 50, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Michamvi", to: "Pongwe", price: 50, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Michamvi", to: "Matemwe", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Michamvi", to: "Nungwi / Kendwa", price: 50, image: "/images/vehicles/alphard-white.png" },
+  
+  // Makunduchi to North/East
+  { from: "Makunduchi", to: "Kiwengwa", price: 50, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Makunduchi", to: "P/Mchangani", price: 50, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Makunduchi", to: "Marumbi", price: 50, image: "/images/vehicles/alphard-white.png" },
+  { from: "Makunduchi", to: "Uroa", price: 50, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Makunduchi", to: "Pongwe", price: 50, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Makunduchi", to: "Matemwe", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Makunduchi", to: "Nungwi / Kendwa", price: 50, image: "/images/vehicles/alphard-white.png" },
+  
+  // Kizimkazi to North/East
+  { from: "Kizimkazi", to: "Kiwengwa", price: 50, image: "/images/vehicles/alphard-gold.jpg" },
+  { from: "Kizimkazi", to: "P/Mchangani", price: 50, image: "/images/vehicles/alphard-black.jpg" },
+  { from: "Kizimkazi", to: "Marumbi", price: 50, image: "/images/vehicles/alphard-white.png" },
+  { from: "Kizimkazi", to: "Uroa", price: 50, image: "/images/vehicles/alphard-white-van.jpg" },
+  { from: "Kizimkazi", to: "Pongwe", price: 50, image: "/images/vehicles/alphard-black-2.jpg" },
+  { from: "Kizimkazi", to: "Matemwe", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Kizimkazi", to: "Nungwi / Kendwa", price: 50, image: "/images/vehicles/alphard-white.png" },
+  
+  // Local South/East routes
   { from: "Jambiani", to: "Paje / Bwejuu / Dongwe", price: 15, image: "/images/vehicles/alphard-white.png" },
   { from: "Jambiani", to: "Michamvi", price: 20, image: "/images/vehicles/alphard-black.jpg" },
   { from: "Jambiani", to: "Makunduchi", price: 15, image: "/images/vehicles/alphard-white-rear.jpg" },
   { from: "Jambiani", to: "Kizimkazi", price: 20, image: "/images/vehicles/alphard-black-2.jpg" },
-  { from: "Jambiani", to: "Stone Town", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Jambiani", to: "Uroa / Pongwe", price: 40, image: "/images/vehicles/alphard-white-van.jpg" },
-  { from: "Jambiani", to: "Kiwengwa / P'Mchangani", price: 40, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Jambiani", to: "Nungwi / Kendwa", price: 45, image: "/images/vehicles/alphard-white.png" },
-  { from: "Jambiani", to: "Matemwe", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  // From Nungwi/Kendwa/Matemwe to South/East
-  { from: "Nungwi / Kendwa", to: "Jambiani", price: 60, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Nungwi / Kendwa", to: "Kizimkazi", price: 60, image: "/images/vehicles/alphard-white.png" },
-  { from: "Nungwi / Kendwa", to: "Makunduchi", price: 60, image: "/images/vehicles/alphard-black.jpg" },
-  { from: "Nungwi / Kendwa", to: "Michamvi", price: 60, image: "/images/vehicles/alphard-white-rear.jpg" },
-  { from: "Matemwe", to: "Jambiani", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Matemwe", to: "Kizimkazi", price: 60, image: "/images/vehicles/hiace-van.jpeg" },
-  { from: "Matemwe", to: "Makunduchi", price: 60, image: "/images/vehicles/coaster-28seat.jpeg" },
-  { from: "Matemwe", to: "Paje", price: 60, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/images/vehicles/hiace-van.jpeg" },
+  { from: "Jambiani", to: "Stone Town", price: 50, image: "/images/vehicles/coaster-28seat.jpeg" },
 ]
 
 export default function TransfersPage() {
