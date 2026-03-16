@@ -16,6 +16,14 @@ export const metadata: Metadata = {
     "Book reliable and comfortable transfer services across Zanzibar. Airport transfers starting at $15, hotel transfers, and ferry connections to Stone Town, Nungwi, Paje, Jambiani, and all major destinations. Professional drivers and modern vehicles available 24/7.",
   keywords:
     "Zanzibar transfers, airport transfer, ferry transfer, hotel transfer, Zanzibar transportation, Stone Town transfer, Nungwi transfer, Velocity Zanzibar",
+  openGraph: {
+    title: "Zanzibar Airport & Hotel Transfers | Velocity Zanzibar",
+    description: "Reliable transfer services across Zanzibar Island with professional drivers.",
+    url: "https://www.velocityzanzibar.com/transfers",
+  },
+  alternates: {
+    canonical: "https://www.velocityzanzibar.com/transfers",
+  },
 }
 
 interface TransferRoute {
@@ -27,8 +35,8 @@ interface TransferRoute {
 
 const transferRoutes: TransferRoute[] = [
   // Airport/Ferry to all destinations - $40
-  { from: "Airport / Ferry", to: "Nungwi / Kendwa", price: 40, image: "/images/vehicles/alphard-white-rear.jpg" },
-  { from: "Airport / Ferry", to: "Matemwe", price: 40, image: "/images/vehicles/coaster-28seat.jpeg" },
+  { from: "Airport / Ferry", to: "Nungwi / Kendwa", price: 80, image: "/coaster 80 dollars.jpg" },
+  { from: "Airport / Ferry", to: "Matemwe", price: 80, image: "/coaster 80 dollars.jpg" },
   { from: "Airport / Ferry", to: "P/Mchangani", price: 40, image: "/images/vehicles/alphard-white-van.jpg" },
   { from: "Airport / Ferry", to: "Kiwengwa", price: 40, image: "/images/vehicles/alphard-black-2.jpg" },
   { from: "Airport / Ferry", to: "Pongwe", price: 40, image: "/images/vehicles/alphard-white-van.jpg" },
@@ -45,7 +53,7 @@ const transferRoutes: TransferRoute[] = [
   { from: "Airport / Ferry", to: "Chuini", price: 20, image: "/images/vehicles/alphard-white.png" },
   { from: "Airport / Ferry", to: "M/Pwani", price: 30, image: "/images/vehicles/alphard-black.jpg" },
   { from: "Airport / Ferry", to: "Chwaka", price: 30, image: "/images/vehicles/alphard-gold.jpg" },
-  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/images/vehicles/hiace-van.jpeg" },
+  { from: "Airport / Ferry", to: "Fumba", price: 60, image: "/images/vehicles/hiace-van.jpeg" },
   
   // South/East to North/East - $50
   // Jambiani to North/East

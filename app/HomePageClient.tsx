@@ -53,10 +53,10 @@ function useScrollAnimation() {
 // ─── Transfer Routes Data ───
 const highlightTransfers = [
   { from: "Airport / Ferry", to: "Stone Town", price: 15, image: "/new transfer taxi used on homepage .jpeg" },
-  { from: "Airport / Ferry", to: "Nungwi - Kendwa", price: 35, image: "/new transfer taxi used n homepage 2.jpeg" },
+  { from: "Airport / Ferry", to: "Nungwi - Kendwa", price: 80, image: "/coaster 80 dollars.jpg" },
   { from: "Airport / Ferry", to: "Paje", price: 40, image: "/new transfer taxi used on homepage .jpeg" },
-  { from: "Airport / Ferry", to: "Fumba", price: 40, image: "/new transfer taxi used n homepage 2.jpeg" },
-  { from: "Airport / Ferry", to: "Matemwe", price: 40, image: "/new transfer taxi used on homepage .jpeg" },
+  { from: "Airport / Ferry", to: "Fumba", price: 60, image: "/images/vehicles/hiace-van.jpeg" },
+  { from: "Airport / Ferry", to: "Matemwe", price: 80, image: "/coaster 80 dollars.jpg" },
   { from: "Airport / Ferry", to: "Jambiani", price: 40, image: "/new transfer taxi used n homepage 2.jpeg" },
 ]
 
@@ -217,7 +217,7 @@ export default function HomePageClient() {
     { name: "Salaam Cave", price: 40, img: "/salaam cave.jpeg", desc: "Explore the mysterious underground caves of Zanzibar with stunning rock formations and crystal-clear natural pools hidden beneath the surface.", link: "/zanzibar" },
     { name: "Kizimkazi Dolphins", price: 35, img: "/velcoity zanzibar images/Kizimkazi-Dolphins-2-845x684.webp", desc: "Swim with wild dolphins in their natural habitat at Kizimkazi. An unforgettable wildlife encounter in the warm waters of the Indian Ocean.", link: "/zanzibar" },
     { name: "Mtende Beach", price: 20, img: "/new mtende.jpeg", desc: "Relax on one of Zanzibar's most serene and untouched beaches. Enjoy crystal-clear waters, soft white sand, and breathtaking coastal views.", link: "/zanzibar" },
-    { name: "Maalum Cave", price: 30, img: "/velcoity zanzibar images/salaam cave.jpg", desc: "Discover the enchanting natural swimming pool hidden inside a limestone cave. A magical spot surrounded by lush tropical vegetation.", link: "/zanzibar" },
+    { name: "Maalum Cave", price: 30, img: "/images/tours/maalum-cave.jpg", desc: "Discover the enchanting natural swimming pool hidden inside a limestone cave. A magical spot surrounded by lush tropical vegetation.", link: "/zanzibar/MaalumCave" }
     { name: "The Rock Restaurant", price: 50, img: "/new rock image.jpeg", desc: "Visit Zanzibar's iconic restaurant perched on a rock in the ocean. Enjoy fresh seafood and stunning panoramic views of the Indian Ocean.", link: "/zanzibar" },
     { name: "Mnemba Island Tour", price: 50, img: "/velcoity zanzibar images/mnemba.webp", desc: "Discover pristine coral reefs and swim in crystal-clear waters around this protected marine sanctuary. Perfect for snorkeling enthusiasts.", link: "/zanzibar" },
     { name: "Sunset Dhow Cruise", price: 40, img: "/velcoity zanzibar images/sunset 2.jpg", desc: "Sail into the golden hour aboard a traditional dhow and watch the spectacular Zanzibar sunset paint the sky in brilliant colors.", link: "/zanzibar" },
@@ -709,7 +709,7 @@ export default function HomePageClient() {
               </h2>
               <p className="text-gray-500 text-[13px] sm:text-sm leading-relaxed mb-6">{t("faqDesc")}</p>
               <div className="relative h-48 sm:h-56 rounded-xl overflow-hidden">
-                <Image src="/images/vehicles/alphard-black-2.jpg" alt="Taxi service" fill className="object-cover" sizes="(max-width:1024px)100vw,50vw" />
+                <Image src="/images/vehicles/alphard-white-van.jpg" alt="Taxi service" fill className="object-cover" sizes="(max-width:1024px)100vw,50vw" />
               </div>
             </div>
             <div className="space-y-3">

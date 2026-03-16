@@ -2,14 +2,16 @@ import type { Metadata } from "next"
 import HomePageClient from "./HomePageClient"
 
 export const metadata: Metadata = {
-  title: "Home - Premium Zanzibar Taxi, Tours, Tanzania Safari & Kilimanjaro Climbing",
+  title: "Velocity Zanzibar Tours & Safaris - Premium Zanzibar Taxi, Tours & Tanzania Safari",
   description:
-    "Book Zanzibar taxi for your ride. Reliable, flawless, timely, convenient, and friendly airport taxis. ZANZIONE TOURS & TRAVELS - your trusted partner for seamless travel experiences in Zanzibar and Tanzania.",
+    "Book Zanzibar taxi for your ride. Reliable, flawless, timely, convenient, and friendly airport taxis. Velocity Zanzibar Tours & Safaris - your trusted partner for seamless travel experiences in Zanzibar and Tanzania.",
+  keywords:
+    "Zanzibar taxi, Zanzibar tours, Tanzania safari, airport transfer Zanzibar, Stone Town tours, Safari Blue, Kilimanjaro climbing, Velocity Zanzibar",
   openGraph: {
-    title: "ZANZIONE TOURS & TRAVELS - Your Gateway to East African Adventures",
+    title: "Velocity Zanzibar Tours & Safaris - Your Gateway to East African Adventures",
     description:
       "Book Zanzibar taxi, premium tours, authentic experiences, and unforgettable adventures in Zanzibar, Tanzania, and Mount Kilimanjaro.",
-    url: "https://www.zanzionetours.com",
+    url: "https://www.velocityzanzibar.com",
     images: [
       {
         url: "/images/hero-bg.jpg",
@@ -20,7 +22,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: "https://www.zanzionetours.com",
+    canonical: "https://www.velocityzanzibar.com",
   },
 }
 

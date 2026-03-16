@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Navigation from "@/components/navigation"
 import WhatsAppFloat from "@/components/whatsapp-float"
 import Footer from "@/components/footer"
@@ -6,6 +7,22 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Users, Award, Globe, Heart } from "lucide-react"
 import BookingModal from "@/components/booking-modal"
 import OceanSeparator from "@/components/ocean-separator"
+
+export const metadata: Metadata = {
+  title: "About Us - Velocity Zanzibar Tours & Safaris | Trusted Local Tour Operator",
+  description:
+    "Learn about Velocity Zanzibar Tours & Safaris - your trusted partner for authentic East African adventures. Based in Stone Town, Zanzibar with 10+ years of experience in tours, safaris, and airport transfers.",
+  keywords:
+    "about Velocity Zanzibar, Zanzibar tour operator, Tanzania safari company, Stone Town tours, local travel experts, East African adventures",
+  openGraph: {
+    title: "About Velocity Zanzibar Tours & Safaris",
+    description: "Your trusted partner for authentic East African adventures. Based in Stone Town, Zanzibar.",
+    url: "https://www.velocityzanzibar.com/about",
+  },
+  alternates: {
+    canonical: "https://www.velocityzanzibar.com/about",
+  },
+}
 
 export default function AboutPage() {
   return (

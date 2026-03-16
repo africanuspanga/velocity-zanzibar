@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     canonical: "https://www.velocityzanzibar.com",
   },
   verification: {
-    google: "your-google-verification-code",
+    google: "c84a6bc1ef92d42b",
   },
   generator: 'v0.app'
 }

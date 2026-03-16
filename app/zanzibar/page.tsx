@@ -176,7 +176,7 @@ const zanzibarTours = [
   {
     id: 10,
     title: "Maalum Cave",
-    image: "/velcoity zanzibar images/cultural tours.webp",
+    image: "/images/tours/maalum-cave.jpg",
     duration: "Half Day",
     groupSize: "2-25 people",
     price: "$30",

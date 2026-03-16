@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Navigation from "@/components/navigation"
 import WhatsAppFloat from "@/components/whatsapp-float"
 import Footer from "@/components/footer"
@@ -7,6 +8,22 @@ import { Plane, MapPin, Car, Clock, Users, CheckCircle } from "lucide-react"
 import OceanSeparator from "@/components/ocean-separator"
 import Image from "next/image"
 import Link from "next/link"
+
+export const metadata: Metadata = {
+  title: "Our Services - Airport Transfers, Tours & Safaris | Velocity Zanzibar",
+  description:
+    "Explore our comprehensive travel services: airport transfers, hotel transfers, taxi services, Zanzibar tours, Tanzania safaris, and Kilimanjaro climbing. Professional, reliable service throughout East Africa.",
+  keywords:
+    "Zanzibar services, airport transfer service, hotel transfer, taxi service, tour operator services, safari booking, Kilimanjaro climbing packages",
+  openGraph: {
+    title: "Our Services - Velocity Zanzibar Tours & Safaris",
+    description: "Comprehensive travel services for your East African adventure.",
+    url: "https://www.velocityzanzibar.com/services",
+  },
+  alternates: {
+    canonical: "https://www.velocityzanzibar.com/services",
+  },
+}
 
 const services = [
   {
