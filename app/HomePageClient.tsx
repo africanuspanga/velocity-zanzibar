@@ -20,12 +20,12 @@ import {
   Car,
   DollarSign,
   Wifi,
-  Calendar,
-  Clock,
 } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import BookingModal from "@/components/booking-modal"
+import WaterSportsSection from "@/components/water-sports-section"
+import QuadBikingSection from "@/components/quad-biking-section"
 
 // ─── Scroll Animation Hook ───
 function useScrollAnimation() {
@@ -469,6 +469,12 @@ export default function HomePageClient() {
           </div>
         </div>
       </section>
+
+      {/* ═══════ WATER SPORTS ═══════ */}
+      <WaterSportsSection />
+
+      {/* ═══════ QUAD BIKING ═══════ */}
+      <QuadBikingSection />
 
       {/* ═══════ TRANSFER SERVICES ═══════ */}
       <section className="py-12 sm:py-20 bg-white">

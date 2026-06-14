@@ -1,4 +1,4 @@
-# Enable directory browsing
+# Enable symbolic links for mod_rewrite
 Options +FollowSymLinks
 
 # Set default index files

@@ -11,7 +11,7 @@ import ScrollToTop from "@/components/scroll-to-top"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Kizimkazi Wild Dolphin Tour - Swim with Dolphins in Zanzibar | ZANZIONE TOURS",
+  title: "Kizimkazi Wild Dolphin Tour - Swim with Dolphins in Zanzibar | Velocity Zanzibar Tours & Safaris",
   description:
     "Witness and swim with wild dolphins on Zanzibar's South Coast. Enjoy a unique 3-hour experience in Kizimkazi, spotting and swimming with dolphins in their natural habitat.",
 }

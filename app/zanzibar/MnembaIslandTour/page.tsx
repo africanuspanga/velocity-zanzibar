@@ -11,7 +11,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Mnemba Island Snorkeling Tour - Best Snorkeling in Zanzibar | ZANZIONE TOURS",
+  title: "Mnemba Island Snorkeling Tour - Best Snorkeling in Zanzibar | Velocity Zanzibar Tours & Safaris",
   description:
     "Dive into Zanzibar's best snorkeling spot at Mnemba Island. Explore pristine coral reefs, swim with tropical fish, green turtles, and spot dolphins in this protected marine sanctuary.",
 }

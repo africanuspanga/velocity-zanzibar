@@ -11,7 +11,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Sunset Dhow Cruise Zanzibar - Romantic Evening Sailing | ZANZIONE TOURS",
+  title: "Sunset Dhow Cruise Zanzibar - Romantic Evening Sailing | Velocity Zanzibar Tours & Safaris",
   description:
     "Experience an unforgettable romantic evening on a traditional Arabian dhow. Enjoy stunning sunset views, local delights, and traditional music while sailing from Stone Town, Nungwi, or Kendwa Beach.",
 }

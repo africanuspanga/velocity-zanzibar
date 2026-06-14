@@ -20,7 +20,6 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.velocityzanzibar.com"),
   title: {
     default: "Velocity Zanzibar Tours & Safaris - Premium Zanzibar Tours, Tanzania Safari & Kilimanjaro Climbing",
-    template: "%s | Velocity Zanzibar Tours & Safaris",
   },
   description:
     "Experience authentic East African adventures with Velocity Zanzibar Tours & Safaris. Based in Stone Town, Zanzibar, we offer premium island tours, Tanzania safaris, and Kilimanjaro climbing expeditions. Expert local guides, personalized service, and unforgettable memories.",

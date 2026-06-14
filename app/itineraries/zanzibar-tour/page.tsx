@@ -3,7 +3,6 @@ import WhatsAppFloat from "@/components/whatsapp-float"
 import Footer from "@/components/footer"
 import { Star, Clock } from 'lucide-react'
 import Image from "next/image"
-import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "Complete 5-day Zanzibar experience including Safari Blue, Jozani Forest, Stone Town, Prison Island, spice farms, and The Rock Restaurant. All-inclusive beach and culture tour package.",
   alternates: {
-    canonical: "https://www.zanzionetours.com/itineraries/zanzibar-tour",
+    canonical: "https://www.velocityzanzibar.com/itineraries/zanzibar-tour",
   },
 }
 

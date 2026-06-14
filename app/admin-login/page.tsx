@@ -24,7 +24,7 @@ export default function AdminLoginPage() {
     setLoading(true)
 
     // Simple client-side authentication
-    if (email === "admin@zanzionetours.com" && password === "Zanzi@1964") {
+    if (email === "admin@velocityzanzibar.com" && password === "Zanzi@1964") {
       // Store auth token in localStorage
       localStorage.setItem("admin_authenticated", "true")
       localStorage.setItem("admin_email", email)
@@ -42,14 +42,14 @@ export default function AdminLoginPage() {
           <div className="mx-auto">
             <Image
               src="/images/admin-logo.png"
-              alt="Zanzione Tours Logo"
+              alt="Velocity Zanzibar Logo"
               width={150}
               height={150}
               className="mx-auto"
             />
           </div>
           <CardTitle className="text-3xl font-display text-ocean">Admin Login</CardTitle>
-          <p className="text-muted-foreground">ZANZIONE TOURS & TRAVELS</p>
+          <p className="text-muted-foreground">Velocity Zanzibar Tours & Safaris</p>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleLogin} className="space-y-4">
@@ -60,7 +60,7 @@ export default function AdminLoginPage() {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="admin@zanzionetours.com"
+                  placeholder="admin@velocityzanzibar.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="pl-10"

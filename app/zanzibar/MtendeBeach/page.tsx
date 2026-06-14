@@ -10,16 +10,13 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Mtende Beach Tour - Zanzibar's Secret Cove | ZANZIONE TOURS",
+  title: "Mtende Beach Tour - Zanzibar's Secret Cove | Velocity Zanzibar Tours & Safaris",
   description:
     "Discover Mtende Beach on Zanzibar's southeast coast - a secluded cove with dramatic rock formations, tide pools, and authentic local culture. Experience extreme tides, natural swimming pools, and the famous rock swing.",
   keywords: "Mtende Beach Zanzibar, Makunduchi beach, secluded beach Zanzibar, tide pools, rock swing Zanzibar",
 }
 
 export default function MtendeBeachPage() {
-  const whatsappNumber = "255710885320"
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi, I'm interested in booking the Mtende Beach tour. Can you provide more details?`
-
   return (
     <div className="min-h-screen bg-gray-50">
       <Navigation />
@@ -28,7 +25,7 @@ export default function MtendeBeachPage() {
       <section className="relative h-[500px] bg-gradient-to-r from-cyan-600 to-blue-500">
         <div className="absolute inset-0">
           <Image
-            src="/images/mtende-20beach.jpeg"
+            src="/images/tours/mtende-beach.jpg"
             alt="Mtende Beach - Secluded Paradise"
             fill
             className="object-cover opacity-40"

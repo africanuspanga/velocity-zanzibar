@@ -16,10 +16,6 @@ export const metadata: Metadata = {
 }
 
 export default function TanzaniaSafari10Days() {
-  const whatsappMessage = encodeURIComponent(
-    "Hello! I'm interested in booking the 10 Days Tanzania Safari Package ($3,720 per person). Can you provide more details?"
-  )
-
   return (
     <div className="min-h-screen">
       <Navigation />

@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Maalum Cave Tour - Natural Freshwater Swimming Pool & Limestone Grotto | ZANZIONE TOURS",
+  title: "Maalum Cave Tour - Natural Freshwater Swimming Pool & Limestone Grotto | Velocity Zanzibar Tours & Safaris",
   description:
     "Discover Maalum Cave in Paje - a hidden natural limestone oasis with crystal-clear freshwater pools. Swim in mineral-rich waters, explore stunning stalactites, and relax in this unique geological wonder.",
   keywords:
@@ -18,9 +18,6 @@ export const metadata: Metadata = {
 }
 
 export default function MaalumCavePage() {
-  const whatsappNumber = "255710885320"
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi, I'm interested in booking the Maalum Cave tour. Can you provide more details?`
-
   return (
     <div className="min-h-screen bg-gray-50">
       <Navigation />
@@ -29,7 +26,7 @@ export default function MaalumCavePage() {
       <section className="relative h-[500px] bg-gradient-to-r from-emerald-600 to-teal-500">
         <div className="absolute inset-0">
           <Image
-            src="/images/maalum-20cave.jpeg"
+            src="/images/tours/maalum-cave.jpg"
             alt="Maalum Cave - Natural Freshwater Pool"
             fill
             className="object-cover opacity-40"

@@ -11,7 +11,7 @@ import ScrollToTop from "@/components/scroll-to-top"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Spice Farm Tour - Experience the Spice Island | ZANZIONE TOURS",
+  title: "Spice Farm Tour - Experience the Spice Island | Velocity Zanzibar Tours & Safaris",
   description:
     "Discover why Zanzibar is called the Spice Island. Walk through spice plantations, taste and smell exotic spices including turmeric, cinnamon, cloves, and nutmeg.",
 }

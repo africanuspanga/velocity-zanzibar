@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Fly-in safari to Serengeti National Park from Zanzibar. 2 days of game drives, Big Five viewing, accommodation included. Experience the Great Migration and Tanzania's premier wildlife destination.",
   alternates: {
-    canonical: "https://www.zanzionetours.com/itineraries/serengeti-safari",
+    canonical: "https://www.velocityzanzibar.com/itineraries/serengeti-safari",
   },
 }
 

@@ -16,12 +16,6 @@ export const metadata: Metadata = {
 }
 
 export default function Serengeti3DaysPage() {
-  const whatsappNumber = "255682025257"
-  const message = encodeURIComponent(
-    "Hello! I'm interested in booking the 3 Days 2 Nights Serengeti Safari from Zanzibar ($2,048 per person). Can you provide more details?"
-  )
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${message}`
-
   return (
     <div className="min-h-screen">
       <Navigation />

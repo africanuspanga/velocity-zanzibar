@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "The Rock Restaurant Zanzibar - Iconic Ocean Dining Experience | ZANZIONE TOURS",
+  title: "The Rock Restaurant Zanzibar - Iconic Ocean Dining Experience | Velocity Zanzibar Tours & Safaris",
   description:
     "Visit the world-famous Rock Restaurant built on a rock in the Indian Ocean. Enjoy fresh seafood, snorkeling at Michamvi Beach, and unforgettable dining with stunning ocean views. Book your Rock Restaurant tour today!",
   keywords:

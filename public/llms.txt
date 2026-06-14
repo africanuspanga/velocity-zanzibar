@@ -93,6 +93,20 @@ Thrilling safari through Serengeti, Tarangire, Lake Manyara, and Ngorongoro.
 ### 4. Kilimanjaro Climbing
 Mount Kilimanjaro climbing expeditions via various routes including Machame, Lemosho, Marangu, and Rongai routes.
 
+### 5. Water Sports
+Thrilling ocean adventures in Zanzibar's turquoise lagoons.
+- Jet Ski Adventure — $45
+- Jet Car Experience — $100
+- Jet Car Rolls Royce — $130
+- Kayak Exploration — from $25
+- Drone Photography — $50 per activity
+
+### 6. Quad Biking
+4-hour northern Zanzibar quad expedition from Nungwi to Kendwa.
+- $85 per quad (up to 2 people)
+- Morning: 9:00 AM – 1:00 PM | Afternoon: 2:00 PM – 6:00 PM
+- Stops: Kaskazini private beach, Kidotti village, Kendwa Beach
+
 ## Key Features
 
 - **Private Transfer:** Exclusive, private transfers with professional drivers
@@ -111,6 +125,7 @@ English, Arabic, Danish, Norwegian, Swedish, German, Italian, Spanish, French, R
 
 ## Sitemap
 
+Main pages:
 - Homepage: /
 - About Us: /about
 - Services: /services
@@ -120,6 +135,8 @@ English, Arabic, Danish, Norwegian, Swedish, German, Italian, Spanish, French, R
 - Kilimanjaro: /kilimanjaro
 - Itineraries: /itineraries
 - Contact: /contact
+
+For the complete list of all tour and itinerary pages, see https://www.velocityzanzibar.com/sitemap.xml
 
 ## Meta Information
 

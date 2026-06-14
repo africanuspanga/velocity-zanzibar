@@ -1,293 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
-  <!-- Homepage -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://www.velocityzanzibar.com/</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  
-  <!-- Main Pages -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/about</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/contact</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/services</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/transfers</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- Zanzibar Tours Main Page -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- Individual Zanzibar Tour Pages -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/SafariBlueTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/StoneTownTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/PrisonIslandTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/NakupendaSandbankTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/SpiceFarmTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/JozaniForestTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/SalaamCave</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/KizimkaziDolphinsTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/MtendeBeach</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/MaalumCave</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/TheRockRestaurant</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/MnembaIslandTour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/zanzibar/SunsetDhowCruise</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
-  <!-- Safari Tours -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/safari</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- Kilimanjaro Climbing -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/kilimanjaro</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- Itineraries -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  
-  <!-- Individual Itinerary Pages -->
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-tour</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-3-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-4-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-5-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-7-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-8-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-9-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/zanzibar-10-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/mikumi-day-trip</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/mikumi-safari</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/selous-day-trip</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/serengeti-safari</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/serengeti-3-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/serengeti-balloon-safari</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/tanzania-safari-5-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/tanzania-safari-7-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/tanzania-safari-8-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
+
   <url>
     <loc>https://www.velocityzanzibar.com/itineraries/tanzania-safari-10-days</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

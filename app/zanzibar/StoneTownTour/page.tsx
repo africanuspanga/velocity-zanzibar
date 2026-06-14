@@ -11,7 +11,7 @@ import Image from "next/image"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Stone Town Walking Tour - UNESCO World Heritage Site | ZANZIONE TOURS",
+  title: "Stone Town Walking Tour - UNESCO World Heritage Site | Velocity Zanzibar Tours & Safaris",
   description:
     "Explore Zanzibar's UNESCO World Heritage Site with expert local guides. Discover historic landmarks, bustling markets, and Swahili culture in a half-day walking tour.",
 }

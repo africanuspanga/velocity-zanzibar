@@ -11,14 +11,14 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Nakupenda Sandbank Trip - Swim, Snorkel & Relax | ZANZIONE TOURS",
+  title: "Nakupenda Sandbank Trip - Swim, Snorkel & Relax | Velocity Zanzibar Tours & Safaris",
   description:
     "Experience the pristine 'I Love You' sandbank. 5-star rated tour with snorkeling, seafood BBQ, and crystal-clear waters. Book now with best price guarantee!",
   keywords: "Nakupenda sandbank, Zanzibar sandbank tour, snorkeling Zanzibar, seafood BBQ, romantic beach Zanzibar",
   openGraph: {
     title: "Nakupenda Sandbank Trip - Paradise in Zanzibar",
     description: "Swim, snorkel, and relax on the pristine 'I Love You' sandbank with seafood BBQ lunch.",
-    url: "https://www.zanzionetours.com/zanzibar/NakupendaSandbankTour",
+    url: "https://www.velocityzanzibar.com/zanzibar/NakupendaSandbankTour",
   },
 }
 

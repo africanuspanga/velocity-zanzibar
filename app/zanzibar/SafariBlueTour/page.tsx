@@ -10,16 +10,13 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Zanzibar Safari Blue Trip - Full Day Snorkeling & Seafood BBQ Tour | ZANZIONE TOURS",
+  title: "Zanzibar Safari Blue Trip - Full Day Snorkeling & Seafood BBQ Tour | Velocity Zanzibar Tours & Safaris",
   description:
     "Experience Zanzibar's best marine adventure! Safari Blue full-day tour in Menai Bay with snorkeling, sandbanks, Kwale Island lagoon, seafood BBQ lunch, and traditional dhow sailing. Book now with expert local guides.",
   keywords: "Safari Blue Zanzibar, Menai Bay tour, Zanzibar snorkeling, sandbank trip, seafood BBQ, dhow sailing, Kwale Island, marine safari",
 }
 
 export default function SafariBlueTourPage() {
-  const whatsappNumber = "255710885320"
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi, I'm interested in booking the Safari Blue Trip tour. Can you provide more details?`
-
   return (
     <div className="min-h-screen bg-gray-50">
       <Navigation />

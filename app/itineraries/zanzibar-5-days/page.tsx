@@ -7,13 +7,34 @@ import Navigation from "@/components/navigation"
 import WhatsAppFloat from "@/components/whatsapp-float"
 import Footer from "@/components/footer"
 import BookingModal from "@/components/booking-modal"
+import type { Metadata } from "next"
+
+export const metadata: Metadata = {
+  title: "Zanzibar 5 Days 4 Nights Package - Spice Island Adventure | Velocity Zanzibar Tours & Safaris",
+  description:
+    "Discover Zanzibar on a 5-day package including Stone Town, spice tours, beaches, and more. Starting from $740 per person.",
+  keywords:
+    "Zanzibar 5 days 4 nights, Spice Island adventure, Safari Blue, Mnemba dolphins, Stone Town, Zanzibar package",
+  alternates: {
+    canonical: "https://www.velocityzanzibar.com/itineraries/zanzibar-5-days",
+  },
+  openGraph: {
+    title: "Zanzibar 5 Days 4 Nights Package - Spice Island Adventure | Velocity Zanzibar Tours & Safaris",
+    description:
+      "Discover Zanzibar on a 5-day package including Stone Town, spice tours, beaches, and more. Starting from $740 per person.",
+    url: "https://www.velocityzanzibar.com/itineraries/zanzibar-5-days",
+    images: [
+      {
+        url: "/velcoity zanzibar images/beaches.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Zanzibar Beach Paradise",
+      },
+    ],
+  },
+}
 
 export default function Zanzibar5DaysPackage() {
-  const whatsappNumber = "255682025257"
-  const packageName = "Zanzibar 5 Days 4 Nights Package"
-  const whatsappMessage = `Hi, I'm interested in booking the ${packageName} ($740). Can you provide more details?`
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
-
   return (
     <>
       <Navigation />

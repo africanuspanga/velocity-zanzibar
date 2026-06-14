@@ -11,7 +11,7 @@ import ScrollToTop from "@/components/scroll-to-top"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Prison Island Tour - Meet Giant Tortoises | ZANZIONE TOURS",
+  title: "Prison Island Tour - Meet Giant Tortoises | Velocity Zanzibar Tours & Safaris",
   description:
     "Visit Changuu Island (Prison Island) and meet giant Aldabra tortoises over 100 years old. Half-day boat trip with swimming and relaxation on beautiful beaches.",
 }

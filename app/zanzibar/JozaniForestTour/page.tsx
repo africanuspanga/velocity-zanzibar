@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Jozani Forest Walking Tour - Meet Rare Red Colobus Monkeys | ZANZIONE TOURS",
+  title: "Jozani Forest Walking Tour - Meet Rare Red Colobus Monkeys | Velocity Zanzibar Tours & Safaris",
   description:
     "Explore Jozani Chwaka Bay National Park on a 3-hour guided walking tour. See the endangered Zanzibar Red Colobus Monkeys, explore mangrove boardwalks, and discover rare flora. Expert local guides included.",
   keywords:

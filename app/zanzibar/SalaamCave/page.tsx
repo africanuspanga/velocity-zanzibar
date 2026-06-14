@@ -10,7 +10,7 @@ import type { Metadata } from "next"
 import BookingModal from "@/components/booking-modal"
 
 export const metadata: Metadata = {
-  title: "Salaam Cave Tour - Sea Turtle Sanctuary & Natural Swimming Pool | ZANZIONE TOURS",
+  title: "Salaam Cave Tour - Sea Turtle Sanctuary & Natural Swimming Pool | Velocity Zanzibar Tours & Safaris",
   description:
     "Visit Salaam Cave in Kizimkazi - a unique sea turtle sanctuary and natural coral grotto. Swim with turtles, learn about conservation, and explore crystal-clear saltwater pools in this unforgettable Zanzibar experience.",
   keywords:
@@ -18,9 +18,6 @@ export const metadata: Metadata = {
 }
 
 export default function SalaamCavePage() {
-  const whatsappNumber = "255682025257"
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi, I'm interested in booking the Salaam Cave tour. Can you provide more details?`
-
   return (
     <div className="min-h-screen bg-gray-50">
       <Navigation />

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Full-day flying safari to Mikumi National Park from Zanzibar. See elephants, giraffes, lions, and zebras. Includes round-trip flights, game drive, and bush lunch. Perfect day safari experience.",
   alternates: {
-    canonical: "https://www.zanzionetours.com/itineraries/mikumi-safari",
+    canonical: "https://www.velocityzanzibar.com/itineraries/mikumi-safari",
   },
 }
 
